@@ -3,10 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="How to permanently delete your Calla account and every record, in the app or by email." />
-  <meta name="theme-color" content="#faf8f5" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#16150f" media="(prefers-color-scheme: dark)" />
-  <title>Calla — Delete Your Account</title>
+  <title>Delete your Calla account</title>
   <link rel="icon" href="../../assets/icons/calla.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,8 +17,8 @@
       --ink-faint: #8a857d;
       --line: #e9e4dc;
       --hover: #f4f0ea;
-      --accent: #cc6a52;
-      --tint: #f8eae5;
+      --accent: #6469c4;
+      --tint: #ebecf8;
       --shadow: 0 1px 2px rgba(87, 74, 51, 0.05), 0 8px 28px rgba(87, 74, 51, 0.07);
     }
     @media (prefers-color-scheme: dark) {
@@ -33,8 +30,8 @@
         --ink-faint: #78736a;
         --line: #2c2a22;
         --hover: #262419;
-        --accent: #e0937d;
-        --tint: #342620;
+        --accent: #a3a7e8;
+        --tint: #262838;
         --shadow: none;
       }
     }
@@ -228,19 +225,6 @@
       color: var(--ink-faint);
       border-top: 1px solid var(--line);
     }
-    .lang-switch button { white-space: nowrap; }
-
-    /* Phones: the desktop gutters (24px page + 30px card) left a ~210px
-       column at 320px wide. Trim both so the text gets the width. */
-    @media (max-width: 480px) {
-      .top-nav { padding: 12px 16px; gap: 10px; }
-      .top-nav .app-label { font-size: 14.5px; }
-      header { padding: 40px 16px 4px; }
-      .container { margin-top: 28px; padding: 0 16px 56px; }
-      .section { padding: 22px 20px; border-radius: 14px; }
-      .section ul, .section ol { padding-left: 18px; }
-      .callout, .highlight, .note, .disclaimer { padding: 14px 15px; }
-    }
   </style>
 </head>
 <body>
@@ -258,102 +242,49 @@
 
 <!-- ═══════════════════════════════════════ English -->
 <div id="en">
-  <header>
-    <h1>Delete Your Calla Account</h1>
-    <p>How to permanently delete your account and health data.</p>
-  </header>
-
+  <header><h1>Delete your Calla account</h1><p>Save a copy of anything you need before requesting deletion.</p></header>
   <div class="container">
-
     <div class="section">
-      <h2>1. Delete Your Account in the App</h2>
-      <p>You can delete your account and all of your data directly inside the app:</p>
-      <ol>
-        <li>Open <strong>Calla</strong> and go to <strong>Settings</strong> (tap your initial or photo at the top-left of the Home screen).</li>
-        <li>Scroll to the bottom and tap <strong>Delete account &amp; data</strong>.</li>
-        <li>Confirm the deletion. For security you may be asked to re-enter your password or re-confirm your Apple or Google sign-in.</li>
-      </ol>
-      <p style="margin-top: 10px;">Deletion takes effect immediately and cannot be undone.</p>
+      <h2>1. From the app</h2>
+      <p>Open Settings → Delete account &amp; data if the option is available in your version. Follow the identity check, confirm the request and wait for completion. Completed deletion cannot be undone. If you cannot finish or the control is unavailable, use the email option below.</p>
     </div>
-
     <div class="section">
-      <h2>2. What Gets Deleted</h2>
-      <ul>
-        <li>Your account (email/password, Apple, or Google sign-in) — including a guest account, which is deleted the same way.</li>
-        <li>Every record in your account — mood check-ins, symptoms, vital readings (including any imported from Apple Health or Health Connect), medications and dose history, cycle logs, appointments, journal entries, care-circle contacts, AI chat history, emergency info, and preferences.</li>
-        <li>Every <strong>photo</strong> you attached to a symptom, deleted from Cloud Storage.</li>
-        <li>Every <strong>care-circle share</strong> you created, so nobody you shared with can read anything further — and the reference held on their side, so the share stops appearing for them.</li>
-        <li>The <strong>local copies on your device</strong>: cached entries and the offline queues of check-ins and photo uploads that hadn't yet reached the server.</li>
-        <li>Internal rate-limit counters tied to your account.</li>
-      </ul>
-      <p style="margin-top: 10px;">The app performs this itself, and a <strong>server-side job runs the same sweep independently</strong>, triggered by the account's removal. That covers deletions made outside the app and devices that lose connection partway through, and it retries until it finishes — so a partial deletion cannot leave readable health data behind.</p>
-      <p style="margin-top: 10px;"><strong>Not affected:</strong> the data in Apple Health or Health Connect itself. If you let Calla write back what you recorded — water, mindful minutes, or readings you typed in by hand — those entries remain in your health app; you can delete them there — in Apple Health, via <em>Browse → the data type → Show All Data</em>, filtering by Calla as the source; in Health Connect, via <em>App permissions → Calla → Delete app data</em>.</p>
-      <p style="margin-top: 10px;"><strong>Calla Plus:</strong> a purchase belongs to your App Store or Google Play account, not to your Calla account, so deleting Calla does not refund it. If you sign up again later, <strong>Settings → Restore purchases</strong> brings it back.</p>
+      <h2>2. By email</h2>
+      <p>Send a deletion request to <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a> with the app name and your account email or account identifier if you know it. We may ask you to verify ownership. Leave out passwords, verification codes, photos and health records.</p>
     </div>
-
     <div class="section">
-      <h2>3. Demo Mode — No Account Exists</h2>
-      <p>If you only tried Calla in demo mode, there is no account and no cloud data. Demo entries live on your device only and are discarded when you leave the demo or uninstall the app.</p>
+      <h2>3. What deletion covers</h2>
+      <p>Deletion covers your account, cloud health entries, active shares you created and stored attachments where applicable. An identifier, deletion status, counts and timestamps may be retained to verify cleanup and prevent old devices from restoring deleted entries. A revoked share may retain a recipient identifier.</p>
     </div>
-
     <div class="section">
-      <h2>4. Need Help?</h2>
-      <p>If you can't access the app or run into any issue deleting your account, email us at <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a> from the address you signed up with, and we'll complete the deletion for you.</p>
+      <h2>4. Separate records</h2>
+      <p>Uninstalling the app alone leaves your cloud account in place. Copies saved by other people, original files, records in external health apps and store transaction records are separate. Manage any subscription with the store where you purchased it. See the <a class="contact-link" href="privacy-policy.html">privacy policy</a>.</p>
     </div>
-
-    <p class="updated">Last updated: September 2026</p>
+    <p class="updated">Effective 25 December 2026</p>
   </div>
 </div>
-
-<!-- ═══════════════════════════════════════ Traditional Chinese -->
 <div id="zh">
-  <header>
-    <h1>刪除您的 Calla 帳號</h1>
-    <p>如何永久刪除您的帳號及健康資料。</p>
-  </header>
-
+  <header><h1>刪除您的 Calla 帳號</h1><p>請先另存您需要的資料，再提出刪除要求。</p></header>
   <div class="container">
-
     <div class="section">
-      <h2>1. 在應用程式內刪除帳號</h2>
-      <p>您可直接在應用程式內刪除帳號及所有資料：</p>
-      <ol>
-        <li>開啟 <strong>Calla</strong>，前往<strong>設定</strong>（點選主畫面左上角的姓名縮寫或頭像）。</li>
-        <li>捲動至底部，點選<strong>刪除帳號與資料</strong>。</li>
-        <li>確認刪除。為安全起見，系統可能要求您重新輸入密碼，或重新確認您的 Apple 或 Google 登入。</li>
-      </ol>
-      <p style="margin-top: 10px;">刪除會立即生效，且無法復原。</p>
+      <h2>1. 使用應用程式</h2>
+      <p>若您的版本提供此選項，請開啟「設定 → 刪除帳號與資料」。依提示完成身分驗證、確認要求，並等候完成。完成後即無法復原。若無法操作或找不到入口，請使用下方的電子郵件方式。</p>
     </div>
-
     <div class="section">
-      <h2>2. 哪些資料會被刪除</h2>
-      <ul>
-        <li>您的帳號（電子郵件密碼、Apple 或 Google 登入）— 訪客帳號亦以相同方式刪除。</li>
-        <li>帳號中的每一筆記錄 — 心情打卡、症狀、生命體徵（包括從 Apple 健康或 Health Connect 匯入的讀數）、藥物及服藥記錄、週期記錄、預約、日記、關懷圈聯絡人、AI 聊天記錄、緊急資訊及偏好設定。</li>
-        <li>您為症狀附加的每一張<strong>照片</strong>，會從 Cloud Storage 中刪除。</li>
-        <li>您建立的每一筆<strong>關懷圈分享</strong>，使分享對象無法再讀取任何後續內容 — 以及對方持有的參照，讓該分享不再出現在他們的畫面中。</li>
-        <li><strong>裝置上的本機副本</strong>：快取的記錄，以及尚未送達伺服器的打卡與照片上傳離線佇列。</li>
-        <li>與您帳號相關的內部流量限制計數器。</li>
-      </ul>
-      <p style="margin-top: 10px;">應用程式會自行執行上述作業，同時<strong>伺服器端的作業也會獨立執行相同的清除</strong>，由帳號的移除觸發。這涵蓋了在應用程式外進行的刪除，以及裝置在中途斷線的情況，並會持續重試直到完成 — 因此不完整的刪除不會留下任何可讀取的健康資料。</p>
-      <p style="margin-top: 10px;"><strong>不受影響：</strong>Apple 健康或 Health Connect 本身的資料。若您曾允許 Calla 寫回您記錄的資料 — 飲水量、正念分鐘數或您手動輸入的讀數 — 這些記錄會保留在您的健康應用程式中；您可在該處刪除 — 在 Apple 健康中，可透過<em>瀏覽 → 該資料類型 → 顯示所有資料</em>，並以 Calla 作為來源進行篩選；在 Health Connect 中，可透過<em>應用程式權限 → Calla → 刪除應用程式資料</em>。</p>
-      <p style="margin-top: 10px;"><strong>Calla Plus：</strong>購買屬於您的 App Store 或 Google Play 帳號，而非 Calla 帳號，因此刪除 Calla 帳號不會退款。日後重新註冊時，可在「<strong>設定 → 恢復購買</strong>」找回。</p>
+      <h2>2. 使用電子郵件</h2>
+      <p>請寄信至 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>，註明要刪除帳號、應用程式名稱及您知道的帳號電子郵件或識別碼。我們可能需要確認帳號歸屬。請勿附上密碼、驗證碼、照片或健康紀錄。</p>
     </div>
-
     <div class="section">
-      <h2>3. 示範模式 — 沒有帳號</h2>
-      <p>若您僅以示範模式試用 Calla，則不存在帳號或雲端資料。示範記錄僅存在於您的裝置上，離開示範模式或解除安裝應用程式時即會清除。</p>
+      <h2>3. 刪除範圍</h2>
+      <p>刪除範圍包括帳號、雲端健康記錄、您建立的有效分享及已儲存的附件（如有）。為核對清理結果並防止舊裝置重新寫入資料，可能保留識別碼、刪除狀態、數量與時間。已撤銷的分享可能保留收件人識別碼。</p>
     </div>
-
     <div class="section">
-      <h2>4. 需要協助？</h2>
-      <p>若您無法存取應用程式，或在刪除帳號時遇到任何問題，請使用註冊時的電子郵件地址發送郵件至 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>，我們會協助您完成刪除。</p>
+      <h2>4. 其他記錄</h2>
+      <p>僅移除應用程式會保留雲端帳號。其他人已儲存的副本、原始檔案、外部健康應用程式記錄及商店交易紀錄會獨立保留。如有訂閱，請在購買的商店管理。請參閱<a class="contact-link" href="privacy-policy.html">隱私政策</a>。</p>
     </div>
-
-    <p class="updated">最後更新：2026 年 9 月</p>
+    <p class="updated">本版自 2026 年 12 月 25 日起生效</p>
   </div>
 </div>
-
 <site-footer>&copy; 2026 Calla. All rights reserved.</site-footer>
 
 <script>

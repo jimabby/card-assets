@@ -17,8 +17,8 @@
       --ink-faint: #8a857d;
       --line: #e9e4dc;
       --hover: #f4f0ea;
-      --accent: #b3766c;
-      --tint: #f7ebe8;
+      --accent: #6469c4;
+      --tint: #ebecf8;
       --shadow: 0 1px 2px rgba(87, 74, 51, 0.05), 0 8px 28px rgba(87, 74, 51, 0.07);
     }
     @media (prefers-color-scheme: dark) {
@@ -30,8 +30,8 @@
         --ink-faint: #78736a;
         --line: #2c2a22;
         --hover: #262419;
-        --accent: #d6a297;
-        --tint: #322724;
+        --accent: #a3a7e8;
+        --tint: #262838;
         --shadow: none;
       }
     }
@@ -242,162 +242,75 @@
 
 <!-- ═══════════════════════════════════════ English -->
 <div id="en">
-  <header>
-    <h1>Little Mirrors Privacy Policy</h1>
-    <p>Your pregnancy journey, handled with care.</p>
-  </header>
-
+  <header><h1>Little Mirrors Privacy Policy</h1><p>Your pregnancy journal, family sharing and privacy choices.</p></header>
   <div class="container">
-
     <div class="section">
-      <h2>1. Information We Collect</h2>
-      <p>Little Mirrors collects and stores the following information to provide its features:</p>
-      <ul>
-        <li><strong>Account information</strong> — anonymous Firebase Auth ID assigned on first launch. You are not required to provide an email address or name.</li>
-        <li><strong>Pregnancy profile</strong> — due date, current week, and partner email (if you use Partner Sync).</li>
-        <li><strong>Symptom logs</strong> — symptoms you record by week and severity.</li>
-        <li><strong>Kick Counter and Contraction Timer sessions</strong> — timing data stored in Firestore.</li>
-        <li><strong>Hospital Bag checklist</strong> — your personal checklist state.</li>
-        <li><strong>Food &amp; Label checks</strong> — queries you send to the AI for safety checks.</li>
-      </ul>
-      <p>This data is stored in Firebase Firestore associated with your anonymous account.</p>
+      <h2>1. Accounts and records</h2>
+      <p>Little Mirrors uses Firebase to manage guest or signed-in accounts and store entries. Depending on the features you use, these include pregnancy dates, symptoms, mood, reminders, baby journals, kick counts, contractions, notes and photos. Some records are cached on your device. Account linking may involve an email address or a sign-in provider.</p>
     </div>
-
     <div class="section">
-      <h2>2. AI Features (Lumi)</h2>
-      <p>Little Mirrors includes an AI companion named Lumi, powered by Google Gemini via Firebase AI Logic. The following features send data to Google's servers:</p>
-      <ul>
-        <li><strong>Daily tips</strong> — your current pregnancy week is sent to generate a personalized tip.</li>
-        <li><strong>Symptom advice</strong> — your symptom description and pregnancy week are sent to Gemini.</li>
-        <li><strong>Food &amp; label safety checks</strong> — the food or ingredient you enter is sent to Gemini.</li>
-        <li><strong>Baby Previewer</strong> — if you use this feature, your ultrasound image and optionally photos of both parents are sent to Gemini's image generation model to produce an artistic baby portrait. These images are processed by Google and are not permanently stored by Little Mirrors on its servers. Please only upload images you are comfortable sharing with Google's AI service.</li>
-      </ul>
-      <p>AI conversations and requests are processed by Google under Google's privacy policy. We do not permanently store your AI conversation history on our servers.</p>
+      <h2>2. Health and device permissions</h2>
+      <p>If you authorize Apple Health access, the app can import weight and blood pressure readings. You can revoke access in your device settings. Camera and photo permissions let you choose images. With notifications enabled, platform providers may process a push token. Diagnostic information may be used to troubleshoot failures.</p>
     </div>
-
     <div class="section">
-      <h2>3. Authentication</h2>
-      <p>Little Mirrors uses Firebase Authentication. On first launch you are automatically signed in with an anonymous account — no email or personal information is required. Your data is linked to this anonymous account in Firestore. If you uninstall the app without backing up, your anonymous account data cannot be recovered.</p>
+      <h2>3. AI features</h2>
+      <p>If you use Lumi, check a label or request an image preview, the selected text, prompt context or images, including ultrasound or parent photos you choose, can be sent to Google Gemini through Firebase for processing. Some versions may route these requests through a Tencent Cloud relay in Hong Kong. You can skip these features. AI results are for general information or illustration only.</p>
     </div>
-
     <div class="section">
-      <h2>4. Partner Sync</h2>
-      <p>You may invite a partner to follow along by entering their email address. This email is stored in Firestore and used only to link partner access to your shared pregnancy data. It is not used for marketing. Your partner can view the same milestones, due date, and baby preview.</p>
+      <h2>4. Sharing, backups and purchases</h2>
+      <p>Enabling backup can copy selected media to cloud storage. A partner can access content you choose to share. Disconnecting a partner cannot recall copies they have already saved. The app may process store transaction references, purchase status, credits and referral rewards to provide and restore benefits. Apple or Google handles store payments.</p>
     </div>
-
     <div class="section">
-      <h2>5. Photos &amp; Camera</h2>
-      <p>The Baby Previewer feature requests access to your photo library so you can select an ultrasound image or parent photos. Photos are used only for the AI generation request and are not stored permanently by Little Mirrors.</p>
+      <h2>5. Optional advertising</h2>
+      <p>In versions with ads, adults aged 18 or older on a verified free plan can choose to show one non-personalized Google AdMob banner on the About page. You can skip it and keep using the app. Paid and trial plans have no ads. Use About or Privacy to revisit your choices when available. Little Mirrors excludes pregnancy and health records, journal content, photos and AI prompts from ad requests.</p>
+      <p>When applicable, Google’s consent form lets you review your choices before an ad request. If a required choice is missing, the banner stays hidden. <a class="contact-link" href="https://policies.google.com/privacy" rel="noopener">Google</a> may process IP addresses, device and app identifiers, diagnostics and ad interactions to deliver and measure ads, limit repetition and prevent fraud. This can include an approximate location inferred from your IP address.</p>
     </div>
-
     <div class="section">
-      <h2>6. Data Security</h2>
-      <p>Your data in Firestore is protected by Firebase security rules that ensure only you (and any partner you have explicitly invited) can access it. All data in transit is encrypted.</p>
+      <h2>6. Retention and deletion</h2>
+      <p>Account data remains until you delete it or request removal. The account deletion process covers your profile, cloud entries, associated files, partner links, credits and rewards. After successful deletion the app clears local account data. This does not remove separate records kept by the store, original photos on your device, Apple Health records or copies already shared. See <a class="contact-link" href="account-deletion.html">account deletion instructions</a>.</p>
     </div>
-
     <div class="section">
-      <h2>7. Data Retention &amp; Deletion</h2>
-      <p>Your data is retained in Firestore for as long as your anonymous account exists. To request deletion of your data, please contact us at <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a> and we will delete your account and associated data promptly.</p>
+      <h2>7. Access, corrections and questions</h2>
+      <p>To request access, correction or deletion, contact <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>. Please leave out passwords, payment details and sensitive attachments. We may need to verify that you own the account.</p>
     </div>
-
-    <div class="section">
-      <h2>8. Third-Party Services</h2>
-      <p>Little Mirrors uses the following third-party services:</p>
-      <ul>
-        <li><strong>Firebase (Google)</strong> — Authentication and Firestore database</li>
-        <li><strong>Google Gemini</strong> — AI features (tips, advice, image generation)</li>
-      </ul>
-      <p>Please review Google's privacy policy for how these services handle your data.</p>
-    </div>
-
-    <div class="section">
-      <h2>9. Contact</h2>
-      <p>For questions, feedback, or data deletion requests, please contact us at <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>.</p>
-    </div>
-
-    <p class="updated">Last updated: June 2026</p>
+    <p class="updated">Effective 25 December 2026</p>
   </div>
 </div>
-
-<!-- ═══════════════════════════════════════ Traditional Chinese -->
 <div id="zh">
-  <header>
-    <h1>Little Mirrors 隱私政策</h1>
-    <p>用心呵護您的孕期旅程。</p>
-  </header>
-
+  <header><h1>Little Mirrors 隱私政策</h1><p>瞭解孕期日記、家庭分享與隱私選擇。</p></header>
   <div class="container">
-
     <div class="section">
-      <h2>1. 我們收集的資訊</h2>
-      <p>Little Mirrors 為提供其功能，會收集並儲存以下資訊：</p>
-      <ul>
-        <li><strong>帳號資訊</strong> — 首次啟動時指派的匿名 Firebase Auth ID。您無需提供電子郵件地址或姓名。</li>
-        <li><strong>孕期檔案</strong> — 預產期、目前週數及伴侶的電子郵件（若您使用伴侶同步）。</li>
-        <li><strong>症狀紀錄</strong> — 您依週數和嚴重程度記錄的症狀。</li>
-        <li><strong>胎動計數器與宮縮計時器紀錄</strong> — 儲存於 Firestore 的計時資料。</li>
-        <li><strong>待產包清單</strong> — 您的個人清單狀態。</li>
-        <li><strong>食物與標籤查詢</strong> — 您傳送給 AI 進行安全檢查的查詢內容。</li>
-      </ul>
-      <p>這些資料儲存於與您匿名帳號關聯的 Firebase Firestore 中。</p>
+      <h2>1. 帳號與記錄</h2>
+      <p>Little Mirrors 使用 Firebase 管理訪客或已登入的帳號並儲存記錄。依照所用功能，資料可能包括孕期日期、症狀、心情、提醒、寶寶日記、胎動、宮縮、筆記與照片。部分資料會快取在裝置上。連結帳號可能需要電子郵件或登入服務。</p>
     </div>
-
     <div class="section">
-      <h2>2. AI 功能（Lumi）</h2>
-      <p>Little Mirrors 內建名為 Lumi 的 AI 夥伴，透過 Firebase AI Logic 由 Google Gemini 提供支援。以下功能會將資料傳送至 Google 的伺服器：</p>
-      <ul>
-        <li><strong>每日提示</strong> — 您目前的孕期週數會被傳送以產生個人化提示。</li>
-        <li><strong>症狀建議</strong> — 您的症狀描述和孕期週數會被傳送至 Gemini。</li>
-        <li><strong>食物與標籤安全檢查</strong> — 您輸入的食物或成分會被傳送至 Gemini。</li>
-        <li><strong>寶寶預覽</strong> — 若您使用此功能，您的超音波影像及（可選的）父母雙方照片會被傳送至 Gemini 的影像生成模型，以產生具藝術風格的寶寶肖像。這些影像由 Google 處理，Little Mirrors 不會在其伺服器上永久儲存。請僅上傳您願意分享給 Google AI 服務的影像。</li>
-      </ul>
-      <p>AI 對話與請求由 Google 依據其隱私政策處理。我們不會在伺服器上永久儲存您的 AI 對話歷史。</p>
+      <h2>2. 健康與裝置權限</h2>
+      <p>若您授予 Apple 健康權限，應用程式可匯入體重與血壓資料。您可以在裝置設定撤回權限。相機與照片權限讓您選擇圖片。開啟通知後，平台供應商可能會處理推播權杖。診斷資訊可能用於排除故障。</p>
     </div>
-
     <div class="section">
-      <h2>3. 身份驗證</h2>
-      <p>Little Mirrors 使用 Firebase Authentication。首次啟動時，系統會自動以匿名帳號為您登入——無需電子郵件或個人資訊。您的資料在 Firestore 中與此匿名帳號關聯。若您未備份即解除安裝應用程式，匿名帳號的資料將無法復原。</p>
+      <h2>3. AI 功能</h2>
+      <p>使用 Lumi、標籤檢查或圖片預覽時，選取的文字、提示所需背景或圖片，包括您選擇的超音波影像或家長照片，可能會經由 Firebase 傳送到 Google Gemini 處理。部分版本可能透過香港的騰訊雲中繼服務轉送請求。您可以略過這些功能。AI 結果僅供一般資訊或示意用途。</p>
     </div>
-
     <div class="section">
-      <h2>4. 伴侶同步</h2>
-      <p>您可以輸入伴侶的電子郵件地址，邀請對方一同關注。此電子郵件儲存於 Firestore，僅用於連結伴侶存取您共享的孕期資料，不會用於行銷。您的伴侶可以查看相同的里程碑、預產期及寶寶預覽。</p>
+      <h2>4. 分享、備份與購買</h2>
+      <p>開啟備份後，選取的媒體可能會複製到雲端儲存空間。伴侶可以存取您選擇分享的內容。取消連結無法收回對方已儲存的副本。應用程式可能處理商店交易參考資料、購買狀態、點數及邀請獎勵，以提供和恢復權益。商店付款由 Apple 或 Google 處理。</p>
     </div>
-
     <div class="section">
-      <h2>5. 照片與相機</h2>
-      <p>寶寶預覽功能會請求存取您的相簿，以便您選擇超音波影像或父母照片。照片僅用於 AI 生成請求，Little Mirrors 不會永久儲存。</p>
+      <h2>5. 選用廣告</h2>
+      <p>在支援廣告的版本中，已確認使用免費方案的年滿 18 歲使用者，可以選擇在「關於我們」頁面顯示一則非個人化 Google AdMob 橫幅。略過後仍可使用應用程式。付費與試用方案免廣告。您可以在適用時從「關於我們」或「隱私政策」重新查看選擇。廣告請求不會包含孕期和健康記錄、日記內容、照片或 AI 提示。</p>
+      <p>在適用地區，Google 會在請求廣告前提供同意表單。若缺少必要的選擇，橫幅會保持隱藏。<a class="contact-link" href="https://policies.google.com/privacy" rel="noopener">Google</a> 可能處理 IP 位址、裝置及應用程式識別碼、診斷資訊與廣告互動資料，以投放廣告、衡量成效、限制重複顯示及防止詐欺，並可能由 IP 位址推估大致位置。</p>
     </div>
-
     <div class="section">
-      <h2>6. 資料安全</h2>
-      <p>您在 Firestore 中的資料受 Firebase 安全規則保護，確保只有您本人（以及您明確邀請的伴侶）能夠存取。所有傳輸中的資料均已加密。</p>
+      <h2>6. 保存與刪除</h2>
+      <p>帳號資料會保留至您刪除或要求移除。刪除程序涵蓋個人檔案、雲端記錄、相關檔案、伴侶連結、點數與獎勵。成功後應用程式會清除本機帳號資料。商店獨立保留的紀錄、裝置上的原始照片、Apple 健康記錄及已分享的副本不受影響。請參閱<a class="contact-link" href="account-deletion.html">刪除帳號說明</a>。</p>
     </div>
-
     <div class="section">
-      <h2>7. 資料保留與刪除</h2>
-      <p>只要您的匿名帳號存在，您的資料就會保留在 Firestore 中。如需請求刪除您的資料，請聯絡我們：<a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>，我們將儘速刪除您的帳號及相關資料。</p>
+      <h2>7. 存取、更正與聯絡</h2>
+      <p>如需查閱、更正或刪除資料，請聯絡 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。請勿附上密碼、付款資料或敏感附件。我們可能需要確認帳號歸屬。</p>
     </div>
-
-    <div class="section">
-      <h2>8. 第三方服務</h2>
-      <p>Little Mirrors 使用以下第三方服務：</p>
-      <ul>
-        <li><strong>Firebase（Google）</strong> — 身份驗證與 Firestore 資料庫</li>
-        <li><strong>Google Gemini</strong> — AI 功能（提示、建議、影像生成）</li>
-      </ul>
-      <p>請參閱 Google 的隱私政策，瞭解這些服務如何處理您的資料。</p>
-    </div>
-
-    <div class="section">
-      <h2>9. 聯絡方式</h2>
-      <p>如有疑問、意見或資料刪除請求，請聯絡我們：<a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。</p>
-    </div>
-
-    <p class="updated">最後更新：2026 年 6 月</p>
+    <p class="updated">本版自 2026 年 12 月 25 日起生效</p>
   </div>
 </div>
-
 <site-footer>&copy; 2026 Little Mirrors. All rights reserved.</site-footer>
 
 <script>

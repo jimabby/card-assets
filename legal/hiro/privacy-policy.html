@@ -244,7 +244,7 @@
 <div id="en">
   <header>
     <h1>Hiro Privacy Policy</h1>
-    <p>Your job search, your data — on your devices only.</p>
+    <p>How Quick Practice, desktop pairing and optional cloud sync handle your information.</p>
   </header>
 
   <div class="container">
@@ -252,43 +252,53 @@
     <div class="section">
       <h2>1. The Short Version</h2>
       <ul>
-        <li>We (the developer) run <strong>no servers</strong> and <strong>collect nothing</strong>. No analytics, no advertising, no tracking, no crash reporting.</li>
-        <li>Your data lives in exactly two places, both controlled by you: your own computer, and (optionally) your own Supabase cloud project.</li>
-        <li>You can delete your cloud account and all synced data at any time, directly in the app (<strong>Settings → Delete account</strong>).</li>
+        <li><strong>Quick Practice</strong> runs on your phone without an account. It does not record audio or upload your answers.</li>
+        <li>Pair with your computer over Wi-Fi or, where available, sign in to <strong>Hiro Cloud</strong> to sync your applications.</li>
+        <li>In versions that offer banners, adults can choose to see a non-personalized banner after practice. You can skip this choice and keep practising.</li>
+        <li>To delete a Hiro Cloud account and its synced records, choose <strong>Settings → Delete account</strong>. This leaves your desktop files in place.</li>
       </ul>
     </div>
 
     <div class="section">
       <h2>2. What Hiro Is</h2>
-      <p>Hiro Mobile is a companion app for the Hiro desktop application. It displays job-application data that the desktop app produces and lets you manage it from your phone. This policy explains what data the app handles and where it goes.</p>
+      <p>You can practise interview questions on your phone. Connecting to Hiro on your computer or signing in to a configured cloud account also lets you view and update job applications.</p>
     </div>
 
     <div class="section">
       <h2>3. Data the App Handles</h2>
       <ul>
         <li><strong>Job application data</strong> — job titles, companies, match scores, resumes, cover letters, application statuses, and notes. This data is created by the Hiro desktop app on your computer. Hiro Mobile displays it and lets you edit statuses and notes.</li>
-        <li><strong>Account credentials (cloud mode only)</strong> — an email address and password used to sign in to your Supabase project. The session token is stored securely on your device.</li>
-        <li><strong>Connection settings (Wi-Fi mode only)</strong> — the IP address, port, and pairing token of your desktop, stored on your device.</li>
+        <li><strong>Cloud sign-in</strong> uses your existing Hiro account email and password. The app keeps a session token on your device so you can stay signed in.</li>
+        <li><strong>Desktop pairing</strong> uses the local address and port of your computer and a pairing credential stored on your phone. If you scan a pairing code, Hiro uses your camera to read it.</li>
+        <li><strong>Practice widget.</strong> If you add the widget, it can display a summary of your practice counts, streak and dates. The summary contains no questions or answers.</li>
+        <li><strong>Read aloud.</strong> If you turn it on, your device’s speech service receives the text of the card. Whether speech works offline depends on your chosen voice and speech service.</li>
       </ul>
     </div>
 
     <div class="section">
       <h2>4. Wi-Fi (LAN) Mode</h2>
-      <p>In Wi-Fi mode, your phone communicates directly with the Hiro desktop app on your local network. No data leaves your network and no third party is involved.</p>
+      <p>Your phone connects directly to the desktop app over your local network. Use a private network you trust. Older desktops may use a shared token over an unencrypted connection. Avoid using that option on public Wi-Fi.</p>
     </div>
 
     <div class="section">
       <h2>5. Cloud Mode (Optional, Supabase)</h2>
-      <p>In cloud mode, your application data is synced to a <a class="contact-link" href="https://supabase.com" rel="noopener">Supabase</a> project that <strong>you create and own</strong>. The developer of Hiro has no access to it. Supabase's handling of that data is governed by your agreement with Supabase and their privacy policy. Row Level Security restricts every record to your own account.</p>
-      <p>The app sends no data to the developer or to any other third party.</p>
+      <p>When you sign in to Hiro Cloud, the <a class="contact-link" href="https://supabase.com" rel="noopener">Supabase</a> project configured for your account handles sign-in and sync. Supabase and the project operator process account information and synced records, including application details, statuses and notes.</p>
+      <p>If you enable cloud notifications, Hiro registers a device token. Expo and Apple or Google help deliver the notifications. If you add an interview to your calendar, your calendar provider may sync the event.</p>
+    </div>
+
+    <div class="section">
+      <h2>5a. Optional Banners and Purchases</h2>
+      <p>In versions with this option, users aged 18 or older can allow a non-personalized Google AdMob banner after a completed practice set. Hiro keeps your age choice and banner preference for the current session. Google may store separate consent choices on your device. In <strong>Practice preferences</strong>, choose <strong>Turn off banners</strong> to stop new requests or <strong>Google privacy options</strong> to review available choices.</p>
+      <p>Google may process your IP address, app and device identifiers, diagnostics and ad interactions to serve and measure ads and prevent fraud. Hiro keeps your job details, questions, answers, pairing credentials and cloud account details out of ad requests. See <a class="contact-link" href="https://policies.google.com/privacy" rel="noopener">Google’s privacy policy</a>.</p>
+      <p>Where available, you can remove banners permanently with a one-time purchase. Apple or Google processes the payment. Hiro checks the store’s purchase status and transaction identifiers to verify or restore ownership. Hiro does not receive your payment card details.</p>
     </div>
 
     <div class="section">
       <h2>6. Data Retention and Deletion</h2>
       <ul>
-        <li><strong>Wi-Fi mode:</strong> the app stores only your connection settings, removed when you disconnect or uninstall the app. Your application data stays on your computer.</li>
-        <li><strong>Cloud mode:</strong> synced data is kept in your Supabase project until you delete it. <strong>Settings → Delete account</strong> in the app permanently deletes your cloud account and every synced record. See our <a class="contact-link" href="account-deletion.html">Delete Account</a> page for details.</li>
-        <li>Uninstalling the app removes all locally stored data from your device.</li>
+        <li><strong>On your phone.</strong> Hiro can keep an offline copy of application records. Disconnecting clears the connection, offline cache and widget summary. The desktop keeps its own copy.</li>
+        <li><strong>In the cloud.</strong> Uninstalling the app leaves your cloud account in place. Choose <strong>Settings → Delete account</strong> to delete the account and its synced records. See <a class="contact-link" href="account-deletion.html">Delete Account</a> for details.</li>
+        <li>Deleting a Hiro account does not erase the store’s purchase records or events already saved in your calendar.</li>
       </ul>
     </div>
 
@@ -307,7 +317,7 @@
       <p>Questions about this policy: <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a></p>
     </div>
 
-    <p class="updated">Effective date: 16 July 2026</p>
+    <p class="updated">Effective 25 December 2026</p>
   </div>
 </div>
 
@@ -315,7 +325,7 @@
 <div id="zh">
   <header>
     <h1>Hiro 隱私政策</h1>
-    <p>您的求職資料，只存在您自己的裝置上。</p>
+    <p>瞭解快速練習、桌面配對及選用的雲端同步功能如何處理您的資料。</p>
   </header>
 
   <div class="container">
@@ -323,43 +333,53 @@
     <div class="section">
       <h2>1. 簡要說明</h2>
       <ul>
-        <li>我們（開發者）<strong>不營運任何伺服器</strong>，也<strong>不收集任何資料</strong>。沒有分析、沒有廣告、沒有追蹤、沒有當機回報。</li>
-        <li>您的資料只存在於兩個地方，且皆由您掌控：您自己的電腦，以及（可選的）您自己的 Supabase 雲端專案。</li>
-        <li>您可隨時直接在應用程式內（<strong>設定 → 刪除帳號</strong>）刪除您的雲端帳號及所有已同步的資料。</li>
+        <li><strong>快速練習（Quick Practice）</strong>可直接在手機上使用，無須登入。這項練習不會錄音，也不會上傳您的作答內容。</li>
+        <li>您可以透過 Wi-Fi 與電腦配對。若您的版本支援 <strong>Hiro Cloud</strong>，也可以登入並同步應徵資料。</li>
+        <li>在支援橫幅廣告的版本中，成年人可以自行選擇是否在練習結束後觀看非個人化橫幅廣告。略過這個選項也能繼續練習。</li>
+        <li>若要刪除 Hiro Cloud 帳號及已同步的紀錄，請前往<strong>設定 → 刪除帳號</strong>。電腦上的檔案會保留。</li>
       </ul>
     </div>
 
     <div class="section">
       <h2>2. 關於 Hiro</h2>
-      <p>Hiro Mobile 是 Hiro 桌面應用程式的配套應用程式。它顯示桌面應用程式產生的求職應徵資料，讓您在手機上進行管理。本政策說明應用程式處理哪些資料，以及資料的去向。</p>
+      <p>您可以直接用手機練習面試題目。連上電腦的 Hiro 桌面版或登入已設定的雲端帳號後，還能查看及更新求職應徵資料。</p>
     </div>
 
     <div class="section">
       <h2>3. 應用程式處理的資料</h2>
       <ul>
         <li><strong>求職應徵資料</strong> — 職缺名稱、公司、匹配分數、履歷、求職信、應徵狀態及備注。這些資料由您電腦上的 Hiro 桌面應用程式建立，Hiro Mobile 負責顯示並讓您編輯狀態和備注。</li>
-        <li><strong>帳號憑證（僅限雲端模式）</strong> — 用於登入您的 Supabase 專案的電子郵件地址和密碼。工作階段憑證安全地儲存於您的裝置。</li>
-        <li><strong>連線設定（僅限 Wi-Fi 模式）</strong> — 您桌面電腦的 IP 位址、連接埠及配對憑證，儲存於您的裝置。</li>
+        <li><strong>雲端登入。</strong>您使用現有 Hiro 帳號的電子郵件地址和密碼登入。應用程式會在裝置上儲存登入憑證，讓您保持登入狀態。</li>
+        <li><strong>桌面配對。</strong>配對需要電腦的區域網路位址、連接埠及手機上儲存的配對憑證。若您選擇掃描配對碼，Hiro 會使用相機讀取代碼。</li>
+        <li><strong>練習小工具。</strong>加入小工具後，主畫面可顯示練習次數、連續練習天數及日期摘要。摘要不含題目或答案。</li>
+        <li><strong>朗讀。</strong>若您啟用此功能，裝置的語音服務會收到卡片上的文字。能否離線朗讀取決於您選用的聲音和語音服務。</li>
       </ul>
     </div>
 
     <div class="section">
       <h2>4. Wi-Fi（區域網路）模式</h2>
-      <p>在 Wi-Fi 模式下，您的手機直接與本地網路上的 Hiro 桌面應用程式通訊。資料不會離開您的網路，也沒有任何第三方參與。</p>
+      <p>手機會透過區域網路直接連上桌面版。請使用您信任的私人網路。部分舊版桌面程式可能會透過未加密的連線使用共用憑證，請避免在公共 Wi-Fi 使用這種連線方式。</p>
     </div>
 
     <div class="section">
       <h2>5. 雲端模式（可選，Supabase）</h2>
-      <p>在雲端模式下，您的應徵資料會同步至<strong>由您自行建立並擁有</strong>的 <a class="contact-link" href="https://supabase.com" rel="noopener">Supabase</a> 專案。Hiro 的開發者無法存取該專案。Supabase 對該資料的處理受您與 Supabase 的協議及其隱私政策約束。列級安全性（Row Level Security）確保每筆記錄僅限您本人的帳號存取。</p>
-      <p>應用程式不會向開發者或任何其他第三方傳送資料。</p>
+      <p>登入 Hiro Cloud 後，為您帳號設定的 <a class="contact-link" href="https://supabase.com" rel="noopener">Supabase</a> 專案會處理登入及同步。Supabase 與專案營運者會處理帳號資訊及已同步的紀錄，包括應徵資料、進度及備註。</p>
+      <p>若您開啟雲端通知，Hiro 會登錄裝置的推播憑證，由 Expo 與 Apple 或 Google 協助傳送通知。若您將面試加入行事曆，行事曆服務供應商可能會同步該活動。</p>
+    </div>
+
+    <div class="section">
+      <h2>5a. 選用的橫幅廣告及購買項目</h2>
+      <p>在提供此選項的版本中，年滿 18 歲的使用者可以選擇在完成一組練習後查看 Google AdMob 的非個人化橫幅廣告。Hiro 只會在本次使用期間記住您的年齡選項和橫幅偏好。Google 可能會另行在裝置上儲存您的同意選項。您可以在<strong>練習偏好設定（Practice preferences）</strong>中選擇「Turn off banners」停止新的廣告請求，或選擇「Google privacy options」查看可用的隱私選項。</p>
+      <p>Google 可能會處理 IP 位址、應用程式與裝置識別碼、診斷資料和廣告互動紀錄，用於投放廣告、衡量成效和防範詐騙。Hiro 的廣告請求不包含職缺資料、練習題目、答案、配對憑證或雲端帳號資料。詳見 <a class="contact-link" href="https://policies.google.com/privacy" rel="noopener">Google 隱私權政策</a>。</p>
+      <p>若您的版本提供此選項，可以一次付費永久移除橫幅廣告。Apple 或 Google 負責處理付款。Hiro 透過商店的購買狀態和交易識別碼確認或還原購買資格，不會取得您的付款卡資料。</p>
     </div>
 
     <div class="section">
       <h2>6. 資料保留與刪除</h2>
       <ul>
-        <li><strong>Wi-Fi 模式：</strong>應用程式僅儲存您的連線設定，於中斷連線或解除安裝時移除。您的應徵資料保留在您的電腦上。</li>
-        <li><strong>雲端模式：</strong>同步的資料會保留在您的 Supabase 專案中，直到您刪除為止。在應用程式內使用<strong>設定 → 刪除帳號</strong>可永久刪除您的雲端帳號及每一筆同步記錄。詳情請參閱<a class="contact-link" href="account-deletion.html">刪除帳號</a>頁面。</li>
-        <li>解除安裝應用程式會移除裝置上所有本機儲存的資料。</li>
+        <li><strong>手機上的資料。</strong>Hiro 可在手機上保留應徵紀錄的離線副本。中斷連線會清除連線設定、離線快取和小工具摘要，電腦上的副本則會保留。</li>
+        <li><strong>雲端資料。</strong>解除安裝並不會刪除雲端帳號。請前往<strong>設定 → 刪除帳號</strong>以刪除帳號及已同步的紀錄。詳見<a class="contact-link" href="account-deletion.html">刪除帳號</a>說明。</li>
+        <li>刪除 Hiro 帳號不會移除商店保留的購買紀錄或已儲存至行事曆的活動。</li>
       </ul>
     </div>
 
@@ -378,7 +398,7 @@
       <p>關於本政策的問題，請聯絡：<a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a></p>
     </div>
 
-    <p class="updated">生效日期：2026 年 7 月 16 日</p>
+    <p class="updated">本版自 2026 年 12 月 25 日起生效</p>
   </div>
 </div>
 

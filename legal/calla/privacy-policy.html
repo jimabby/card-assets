@@ -269,10 +269,10 @@
       <h2>1. The Short Version</h2>
       <ul>
         <li>Calla stores your health entries in your own private account so they sync across your devices. Security rules restrict every record to your account — with one exception you control: a <strong>care-circle share</strong> you deliberately create, which lets one person you invite read a scoped summary. See <a class="contact-link" href="#care-circle">Care circle</a>.</li>
-        <li>Calla's free plan shows <strong>ads</strong> (via Google AdMob). In the EEA, the UK and Switzerland you are asked for consent first and can change your choice at any time in <strong>Settings → Privacy → Ad privacy settings</strong>. Your <strong>health data is never used for advertising</strong>, never shared with advertisers, and never sold.</li>
+        <li>In versions with ads, eligible free accounts may see a <strong>non-personalized banner on Home</strong>. Calla Plus removes it. Calla never sends your health data to advertisers, sells it or uses it to select ads.</li>
         <li>The AI companion sends chat messages to Google's Gemini to generate replies; nothing is used to advertise to you.</li>
         <li>If you turn on health sync, Calla <strong>reads</strong> eight kinds of data from Apple Health / Health Connect, and — only if you separately allow it — <strong>writes back</strong> what you record in Calla yourself — water, mindful minutes, and readings you type in by hand. See <a class="contact-link" href="#health">Apple Health &amp; Health Connect</a>.</li>
-        <li>You can permanently delete your account and every record at any time, directly in the app (<strong>Settings → Delete account &amp; data</strong>).</li>
+        <li>Use <strong>Settings → Delete account &amp; data</strong> where available. If you cannot start or finish deletion, contact <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>. Please omit health records and passwords.</li>
       </ul>
     </div>
 
@@ -289,20 +289,20 @@
         <li><strong>Health entries you log</strong> — mood check-ins, sleep, water, steps, symptoms, vital readings (such as blood pressure, heart rate, weight, temperature), medications and dose history, appointments, and journal entries.</li>
         <li><strong>Cycle tracking, if you turn it on</strong> — period start dates, flow, cycle symptoms and notes. Cycle tracking is off by default; when it is off, none of this is collected, and it is never included in a care-circle share.</li>
         <li><strong>Emergency info you choose to add</strong> — blood type, allergies, conditions, and an emergency contact, kept on your profile for your own reference and data exports.</li>
-        <li><strong>Photos you attach to a symptom</strong> — for example a rash, a swelling, or a wound. These are stored as files in your own private folder in Google Cloud Storage and are readable only by your account. They are <strong>never</strong> included in a care-circle share.</li>
+        <li><strong>Symptom photos.</strong> The attachment option is hidden in versions without photo storage. Where supported, files you choose to attach use Cloud Storage for Firebase under your account.</li>
         <li><strong>Care circle</strong> — the names and contact details of family members or carers you add.</li>
         <li><strong>AI chat messages</strong> — the conversations you have with the Calla companion.</li>
         <li><strong>Preferences</strong> — reminder times, units, goals, theme, and your privacy choices.</li>
         <li><strong>Crash diagnostics</strong> — see <a class="contact-link" href="#crash">Crash reporting</a> below.</li>
       </ul>
-      <p>Calla collects no location data, no contacts from your address book, and no usage analytics. Where ads are personalized only with your consent, and non-personalized otherwise — see <a class="contact-link" href="#advertising">Advertising</a> below for exactly what Google receives.</p>
+      <p>Calla does not request your GPS location, access your address book or collect usage analytics. Google may infer an approximate location from your IP address when providing ads. See <a class="contact-link" href="#advertising">Advertising</a> below.</p>
       <p><strong>Guest accounts.</strong> "Continue as guest" creates a real but anonymous account: it has an internal id but no email, password, or name, so there is nothing to sign back in with. Calla warns you before you sign out of a guest account, and <strong>Settings → Protect my account</strong> lets you attach an email address, Apple ID, or Google account at any time — after which the same data is recoverable normally.</p>
     </div>
 
     <div class="section">
       <h2>4. Where Your Data Is Stored</h2>
-      <p>Your entries are stored in <a class="contact-link" href="https://firebase.google.com" rel="noopener">Google Firebase</a> (Firestore, Firebase Authentication, and Cloud Storage for photo attachments), which lets your data sync live across your devices. Firestore and Storage security rules restrict every record and every file to your own signed-in account. The only data another account can ever read is a care-circle share you create yourself — see <a class="contact-link" href="#care-circle">Care circle</a>.</p>
-      <p>Some data is also kept <strong>on your device</strong>: a cached copy of your entries so the app works offline, plus a small queue of check-ins and photo uploads that haven't reached the server yet. Android system backups are disabled for Calla, so this local data is not copied into Google Drive backups. It is removed when you delete your account or uninstall the app.</p>
+      <p>Calla uses Google Firebase Authentication for sign-in and Cloud Firestore for cloud entries. Access rules restrict access to your records. You can choose to create a limited <a class="contact-link" href="#care-circle">care-circle share</a>.</p>
+      <p>The app caches records and may queue changes on your device until your connection returns. Offline changes can be lost if you remove the app before they sync.</p>
       <p><strong>Demo mode:</strong> if you try Calla in demo mode, everything stays on your device only and is discarded when you leave the demo — no account is created and nothing is uploaded.</p>
     </div>
 
@@ -332,14 +332,14 @@
 
     <div class="section" id="advertising">
       <h2>6. Advertising</h2>
-      <p>Calla's free plan shows a small banner ad on a few everyday screens (such as Home, Trends, and the journal). Ads are provided by Google AdMob.</p>
+      <p>In versions with advertising, Calla may show one non-personalized Google AdMob banner on Home when you are signed in and viewing your own profile on the free plan. Calla hides the banner in demo mode, mainland China mode and Privacy mode, and when you are viewing a different profile.</p>
       <ul>
-        <li><strong>Consent comes first.</strong> If you are in the European Economic Area, the United Kingdom, or Switzerland, Calla shows a Google-certified consent message (Google's User Messaging Platform) <strong>before</strong> the advertising SDK starts, and no ad request is made until you have answered it. You can reopen that message and change or withdraw your choice at any time in <strong>Settings → Privacy → Ad privacy settings</strong>.</li>
-        <li>If you do not consent to personalized ads — and everywhere a consent message is not required — ads are <strong>non-personalized</strong>: chosen from general, contextual signals rather than a profile built from your behaviour.</li>
-        <li><strong>Even non-personalized ads use device identifiers</strong> for purposes such as frequency capping, aggregate reporting, and fraud prevention. On iOS, Calla does not request App Tracking Transparency permission, so the advertising identifier is not available for cross-app tracking. Google's Mobile Ads SDK declares device-identifier collection in its own privacy manifest.</li>
-        <li>Your <strong>health entries, journal, photos, AI chats, and any data imported from Apple Health or Health Connect are never shared with AdMob or used to target ads</strong>. Ads never appear on the AI chat, vitals detail, or emergency-info screens.</li>
-        <li>To serve and measure ads and to limit ad fraud, AdMob receives basic technical information such as your device type and model, coarse region, and the ad request itself. See <a class="contact-link" href="https://policies.google.com/technologies/ads" rel="noopener">Google's advertising notice</a> and <a class="contact-link" href="https://business.safety.google/adsprocessorterms/" rel="noopener">Google's ads processor terms</a> for details.</li>
-        <li>Calla Plus, a one-time in-app purchase, removes ads entirely. The purchase is handled by the App Store or Google Play; Calla receives only confirmation that it was made, never your payment details. Settings → Restore purchases brings it back on a new device.</li>
+        <li>Calla checks Google’s consent status before requesting an ad. Where required, Google displays a consent form. You can review or change your choices in <strong>Settings → Privacy → Ad privacy settings</strong> when that option is available.</li>
+        <li><strong>Calla requests only non-personalized ads.</strong> Ad choices never enable personalized ads in Calla. If the required permissions for a basic ad are missing, the banner stays hidden.</li>
+        <li>Google may process an IP address, app and device identifiers, diagnostic information and ad interactions to deliver and measure ads, limit repetition and prevent fraud. Calla does not request Apple’s App Tracking Transparency permission.</li>
+        <li><strong>Health entries, journal text, photos, AI chats and data from Apple Health and Health Connect stay out of advertising requests.</strong> Ads do not appear in the journal, Trends, AI chat, vitals or emergency information.</li>
+        <li>See <a class="contact-link" href="https://policies.google.com/technologies/ads" rel="noopener">Google's advertising notice</a> and <a class="contact-link" href="https://business.safety.google/adsprocessorterms/" rel="noopener">Google's ads processor terms</a> for details.</li>
+        <li>Where available, <strong>Calla Plus</strong> is a one-time purchase that removes ads. Apple or Google handles payment. Calla checks store purchase records to confirm ownership and restore access. Calla does not receive your payment card details.</li>
       </ul>
     </div>
 
@@ -373,11 +373,11 @@
       <h2>10. Data Retention and Deletion</h2>
       <ul>
         <li>Your data is kept in your account until you delete it. Individual entries can be edited or deleted in the app.</li>
-        <li><strong>Settings → Delete account &amp; data</strong> permanently erases, in this order: every care-circle share you created; every photo attachment in Cloud Storage; every check-in, reading, symptom, medication, appointment, journal entry and chat message; the offline queues and cached data on your device; and finally the account itself.</li>
-        <li>The same erasure runs <strong>server-side</strong> as well, triggered by the account's removal. It covers the cases a phone cannot — a deletion made from a support request or an administrative tool, or a device that lost connection halfway through — and it sweeps the same set: your data tree, your Storage folder, shares you own, references held by people you shared with, and internal rate-limit counters. It retries until it completes.</li>
-        <li>Deletion takes effect immediately and cannot be undone. See the <a class="contact-link" href="account-deletion.html">Delete Account</a> page for details.</li>
+        <li>Use <strong>Settings → Delete account &amp; data</strong> where available. If you cannot start or finish deletion, contact <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>. Please omit health records and passwords.</li>
+        <li>Account deletion covers the account, its health records, stored attachments where applicable, and active shares you created. A recipient may keep copies already saved outside Calla. A revoked share may retain the former recipient identifier.</li>
+        <li>Wait for confirmation. Completed deletion cannot be undone. See <a class="contact-link" href="account-deletion.html">Delete your account</a> for help.</li>
         <li>Uninstalling the app removes locally cached data from your device.</li>
-        <li>Backups: Firebase keeps short-lived operational backups of its databases as part of running the service; deleted records age out of those within 30 days.</li>
+        <li>Calla may retain an account identifier, deletion status, counts and timestamps to prevent old devices from restoring deleted records and to check cleanup. Backup copies expire on the service provider’s backup schedule.</li>
       </ul>
     </div>
 
@@ -397,7 +397,7 @@
     <div class="section">
       <h2>10b. Your Rights</h2>
       <p>Depending on where you live (for example under the GDPR or the UK GDPR), you have rights to access, correct, export, restrict, and erase your personal data, and to object to certain processing. Calla is built so you can exercise most of these yourself and immediately: <strong>Settings → Your data</strong> produces a full copy of your data, every entry is editable in the app, and <strong>Settings → Delete account &amp; data</strong> erases everything. For anything else — or to raise a complaint — write to <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>. You also have the right to complain to your local data-protection authority.</p>
-      <p>Calla's legal basis for handling your health entries is your <strong>consent</strong>, given by choosing to record them; for optional features (health sync, AI chat, care-circle sharing, personalized ads, crash reporting) it is the separate consent you give when turning each one on, which you can withdraw at any time by turning it back off.</p>
+      <p>Calla's legal basis for handling your health entries is your <strong>consent</strong>, given by choosing to record them. For optional features (health sync, AI chat, care-circle sharing, crash reporting) it is the separate consent you give when turning each one on, which you can withdraw at any time by turning it back off.</p>
     </div>
 
     <div class="section">
@@ -415,7 +415,7 @@
       <p>Questions about this policy: <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a></p>
     </div>
 
-    <p class="updated">Effective date: 1 October 2026 (previous version: 27 September 2026)</p>
+    <p class="updated">Effective 25 December 2026</p>
   </div>
 </div>
 
@@ -432,10 +432,10 @@
       <h2>1. 簡要說明</h2>
       <ul>
         <li>Calla 將您的健康記錄儲存在您私人的帳號中，以便在您的裝置之間同步。安全規則確保每筆記錄僅限您本人的帳號存取 — 唯一的例外由您自己掌控：您主動建立的<strong>關懷圈分享</strong>，讓您邀請的一位對象可讀取範圍受限的摘要。詳見<a class="contact-link" href="#care-circle-zh">關懷圈</a>。</li>
-        <li>Calla 免費方案會顯示<strong>廣告</strong>（透過 Google AdMob）。若您位於歐洲經濟區、英國或瑞士，我們會先徵求您的同意，您也可隨時在<strong>設定 → 隱私 → 廣告隱私設定</strong>中變更或撤回選擇。您的<strong>健康資料絕不用於廣告</strong>、不會提供給廣告商，也絕不出售。</li>
+        <li>若您的版本支援廣告，符合條件的免費帳號可能會在<strong>首頁看到非個人化橫幅廣告</strong>。Calla Plus 可移除橫幅。Calla 不會將健康資料傳送給廣告商、出售健康資料，或用這些資料選擇廣告。</li>
         <li>AI 夥伴會將聊天訊息傳送至 Google 的 Gemini 以產生回覆；您的資料不會被用於向您投放廣告。</li>
         <li>若您開啟健康同步，Calla 會從 Apple 健康／Health Connect <strong>讀取</strong>八類資料；僅在您另行允許時，才會將您親自在 Calla 記錄的資料<strong>寫回</strong> — 飲水量、正念分鐘數，以及您手動輸入的讀數。詳見 <a class="contact-link" href="#health-zh">Apple 健康與 Health Connect</a>。</li>
-        <li>您可隨時直接在應用程式內（<strong>設定 → 刪除帳號與資料</strong>）永久刪除您的帳號及所有記錄。</li>
+        <li>在支援的版本中，請前往<strong>設定 → 刪除帳號與資料</strong>。若無法開始或完成刪除，請聯絡 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。請勿附上健康紀錄或密碼。</li>
       </ul>
     </div>
 
@@ -452,20 +452,20 @@
         <li><strong>您記錄的健康資料</strong> — 心情打卡、睡眠、飲水、步數、症狀、生命體徵（如血壓、心率、體重、體溫）、藥物及服藥記錄、預約及日記。</li>
         <li><strong>生理週期記錄（若您開啟）</strong> — 經期開始日期、經量、週期症狀及備註。週期追蹤預設關閉；關閉時不會收集任何相關資料，且絕不會包含在關懷圈分享中。</li>
         <li><strong>您選擇填寫的緊急資訊</strong> — 血型、過敏、疾病及緊急聯絡人，保存在您的個人檔案中，供您參考及匯出資料時使用。</li>
-        <li><strong>您為症狀附加的照片</strong> — 例如皮疹、腫脹或傷口。這些照片以檔案形式儲存在 Google Cloud Storage 中您專屬的私人資料夾，僅限您的帳號讀取，且<strong>絕不</strong>納入關懷圈分享。</li>
+        <li><strong>症狀照片。</strong>沒有相片儲存服務的版本不會顯示新增附件的選項。支援附件的版本會將您選擇附加的檔案儲存在帳號下的 Cloud Storage for Firebase。</li>
         <li><strong>關懷圈</strong> — 您新增的家人或照顧者的姓名及聯絡方式。</li>
         <li><strong>AI 聊天訊息</strong> — 您與 Calla 夥伴的對話。</li>
         <li><strong>偏好設定</strong> — 提醒時間、單位、目標、主題及您的隱私選擇。</li>
         <li><strong>當機診斷資料</strong> — 詳見下方「<a class="contact-link" href="#crash-zh">當機回報</a>」一節。</li>
       </ul>
-      <p>Calla 不收集位置資料、不讀取您的通訊錄，也沒有使用分析。個人化廣告僅在取得您同意後才會投放，否則一律為非個人化廣告 — Google 究竟會收到哪些資料，詳見下方「<a class="contact-link" href="#advertising-zh">廣告</a>」一節。</p>
+      <p>Calla 不會要求取得您的 GPS 位置、存取通訊錄或收集使用情況分析資料。提供廣告時，Google 可能會透過 IP 位址推測您的大致位置。詳見下方的<a class="contact-link" href="#advertising-zh">廣告</a>說明。</p>
       <p><strong>訪客帳號。</strong>「以訪客身分繼續」會建立一個真實但匿名的帳號：它有內部識別碼，但沒有電子郵件、密碼或姓名，因此沒有任何可用來重新登入的憑證。Calla 會在您登出訪客帳號前提出警告，您也可隨時透過<strong>設定 → 保護我的帳號</strong>綁定電子郵件、Apple ID 或 Google 帳號 — 綁定後即可正常復原相同的資料。</p>
     </div>
 
     <div class="section">
       <h2>4. 資料儲存位置</h2>
-      <p>您的記錄儲存在 <a class="contact-link" href="https://firebase.google.com" rel="noopener">Google Firebase</a>（Firestore、Firebase 驗證，以及儲存照片附件的 Cloud Storage），讓資料能在您的裝置間即時同步。Firestore 與 Storage 安全規則確保每筆記錄與每個檔案僅限您本人的帳號存取。其他帳號唯一能讀取的資料，是您自行建立的關懷圈分享 — 詳見<a class="contact-link" href="#care-circle-zh">關懷圈</a>。</p>
-      <p>部分資料也會保存在<strong>您的裝置上</strong>：包括供離線使用的記錄快取，以及尚未送達伺服器的少量打卡與照片上傳佇列。Calla 已停用 Android 系統備份，因此這些本機資料不會被複製到 Google 雲端硬碟備份中。當您刪除帳號或解除安裝應用程式時，這些資料即會移除。</p>
+      <p>Calla 使用 Google Firebase 驗證登入身分，並以 Cloud Firestore 儲存雲端記錄。存取規則限制記錄的讀取權。您可以自行決定是否建立有限的<a class="contact-link" href="#care-circle-zh">關懷圈分享</a>。</p>
+      <p>應用程式會在裝置上快取記錄，並可能在恢復連線後同步變更。若在同步前移除應用程式，離線變更可能會遺失。</p>
       <p><strong>示範模式：</strong>若您以示範模式試用 Calla，所有資料僅存在於您的裝置上，離開示範模式時即會清除 — 不會建立帳號，也不會上傳任何資料。</p>
     </div>
 
@@ -495,14 +495,14 @@
 
     <div class="section" id="advertising-zh">
       <h2>6. 廣告</h2>
-      <p>Calla 的免費方案會在部分日常畫面（如首頁、趨勢及日記）顯示小型橫幅廣告，廣告由 Google AdMob 提供。</p>
+      <p>若您的版本支援廣告，當您登入免費帳號並查看自己的個人檔案時，首頁可能會顯示一則 Google AdMob 非個人化橫幅廣告。示範模式、中國大陸模式、隱私模式以及查看他人檔案時都會隱藏橫幅。</p>
       <ul>
-        <li><strong>同意優先。</strong>若您位於歐洲經濟區、英國或瑞士，Calla 會在廣告 SDK 啟動<strong>之前</strong>顯示 Google 認證的同意訊息（Google 使用者訊息平台 UMP），在您回覆之前不會發出任何廣告請求。您可隨時在<strong>設定 → 隱私 → 廣告隱私設定</strong>中重新開啟該訊息，變更或撤回您的選擇。</li>
-        <li>若您不同意個人化廣告 — 以及在所有無須顯示同意訊息的地區 — 廣告一律為<strong>非個人化</strong>：依一般情境訊號選取，而非依您的行為建立的個人檔案。</li>
-        <li><strong>即使是非個人化廣告，仍會使用裝置識別碼</strong>，用於頻率控制、彙總報表及防詐等目的。在 iOS 上，Calla 不會請求「App 追蹤透明度」權限，因此廣告識別碼無法用於跨應用程式追蹤。Google 行動廣告 SDK 已在其隱私資訊清單中聲明會收集裝置識別碼。</li>
-        <li>您的<strong>健康記錄、日記、照片、AI 聊天，以及從 Apple 健康或 Health Connect 匯入的任何資料，絕不會與 AdMob 分享，也不會用於投放廣告</strong>。AI 聊天、生命體徵詳情及緊急資訊畫面上絕不會出現廣告。</li>
-        <li>為投放及衡量廣告並防止廣告詐騙，AdMob 會接收基本技術資訊，例如您的裝置類型與型號、粗略地區及廣告請求本身。詳情請參閱 <a class="contact-link" href="https://policies.google.com/technologies/ads" rel="noopener">Google 的廣告說明</a>及 <a class="contact-link" href="https://business.safety.google/adsprocessorterms/" rel="noopener">Google 廣告資料處理條款</a>。</li>
-        <li>Calla Plus 為一次性應用程式內購買，可完全移除廣告。付款由 App Store 或 Google Play 處理；Calla 只會收到購買完成的確認，絕不會取得您的付款資料。換新裝置時，可在「設定 → 恢復購買」找回。</li>
+        <li>Calla 會在請求廣告前確認 Google 的同意狀態。若有需要，Google 會顯示同意表單。若有提供相關選項，您可以在<strong>設定 → 隱私 → 廣告隱私設定</strong>中查看或變更選擇。</li>
+        <li><strong>Calla 只會請求非個人化廣告。</strong>無論您如何選擇，都不會開啟個人化廣告。若缺少顯示基本廣告所需的同意，橫幅將保持隱藏。</li>
+        <li>Google 可能會處理 IP 位址、應用程式與裝置識別碼、診斷資料和廣告互動紀錄，用於投放廣告、衡量成效、限制重複顯示次數及防範詐騙。Calla 不會要求 Apple 的「App 追蹤透明度」權限。</li>
+        <li><strong>廣告請求不包含健康紀錄、日記內容、照片、AI 對話，或從 Apple 健康及 Health Connect 匯入的資料。</strong>日記、趨勢、AI 聊天、生命徵象詳情和緊急資訊畫面都不會顯示廣告。</li>
+        <li>詳情請參閱 <a class="contact-link" href="https://policies.google.com/technologies/ads" rel="noopener">Google 的廣告說明</a>及 <a class="contact-link" href="https://business.safety.google/adsprocessorterms/" rel="noopener">Google 廣告資料處理條款</a>。</li>
+        <li>若您的版本提供 <strong>Calla Plus</strong>，您可一次付費移除廣告。Apple 或 Google 負責處理付款。Calla 會查詢商店的購買紀錄，以確認或還原購買資格，不會取得您的付款卡資料。</li>
       </ul>
     </div>
 
@@ -536,11 +536,11 @@
       <h2>10. 資料保留與刪除</h2>
       <ul>
         <li>您的資料會保留在您的帳號中，直到您刪除為止。您可在應用程式內編輯或刪除個別記錄。</li>
-        <li>「<strong>設定 → 刪除帳號與資料</strong>」會依序永久清除：您建立的所有關懷圈分享；Cloud Storage 中的所有照片附件；每一筆打卡、讀數、症狀、藥物、預約、日記和聊天記錄；裝置上的離線佇列與快取資料；最後是帳號本身。</li>
-        <li>相同的清除作業也會在<strong>伺服器端</strong>執行，由帳號的移除觸發。它涵蓋手機無法處理的情況 — 例如透過客服請求或管理工具進行的刪除，或裝置在中途斷線 — 並清除相同範圍：您的資料樹、您的 Storage 資料夾、您擁有的分享、分享對象持有的參照，以及內部的流量限制計數器。此作業會持續重試直到完成。</li>
-        <li>刪除立即生效且無法復原。詳情請參閱<a class="contact-link" href="account-deletion.html">刪除帳號</a>頁面。</li>
+        <li>在支援的版本中，請前往<strong>設定 → 刪除帳號與資料</strong>。若無法開始或完成刪除，請聯絡 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。請勿附上健康紀錄或密碼。</li>
+        <li>刪除範圍包括帳號、健康記錄、已儲存的附件（如有），以及您建立的有效分享。收件人可能保留已另存的副本。已撤銷的分享可能仍留有原收件人識別碼。</li>
+        <li>請等候完成確認。完成後即無法復原。詳情請參閱<a class="contact-link" href="account-deletion.html">刪除帳號說明</a>。</li>
         <li>解除安裝應用程式會移除裝置上的本機快取資料。</li>
-        <li>備份：Firebase 在提供服務的過程中會保留短期的資料庫營運備份；已刪除的記錄會在 30 天內從這些備份中淘汰。</li>
+        <li>Calla 可能保留帳號識別碼、刪除狀態、數量與時間，以防止舊裝置重新寫入已刪除的內容並確認清理結果。備份會依服務供應商的時程到期。</li>
       </ul>
     </div>
 
@@ -560,7 +560,7 @@
     <div class="section">
       <h2>10b. 您的權利</h2>
       <p>依您所在地區的法規（例如 GDPR 或英國 GDPR），您享有存取、更正、匯出、限制及刪除您個人資料的權利，並可反對特定的資料處理行為。Calla 的設計讓您能自行且即時行使其中大部分權利：<strong>設定 → 您的資料</strong>可產生您資料的完整副本，每一筆記錄都可在應用程式內編輯，而<strong>設定 → 刪除帳號與資料</strong>則會清除所有內容。其他事項 — 或提出申訴 — 請來信 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。您亦有權向當地的資料保護主管機關提出申訴。</p>
-      <p>Calla 處理您健康記錄的法律依據是您的<strong>同意</strong>，即您選擇記錄它們的行為；至於選用功能（健康同步、AI 聊天、關懷圈分享、個人化廣告、當機回報），依據則是您在開啟各該功能時另行給予的同意，您可隨時透過關閉該功能撤回。</p>
+      <p>Calla 處理您健康記錄的法律依據是您的<strong>同意</strong>，即您選擇記錄它們的行為。至於選用功能（健康同步、AI 聊天、關懷圈分享、當機回報），依據則是您在開啟各該功能時另行給予的同意，您可隨時透過關閉該功能撤回。</p>
     </div>
 
     <div class="section">
@@ -578,7 +578,7 @@
       <p>關於本政策的問題，請聯絡：<a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a></p>
     </div>
 
-    <p class="updated">生效日期：2026 年 10 月 1 日（前一版本：2026 年 9 月 27 日）</p>
+    <p class="updated">本版自 2026 年 12 月 25 日起生效</p>
   </div>
 </div>
 

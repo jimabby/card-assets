@@ -251,7 +251,7 @@
 
     <div class="section">
       <h2>1. Information We Collect</h2>
-      <p>Pockyt stores your financial data — transactions, cards, budgets, goals, recurring entries, subscriptions, and bill splits — locally on your device. Pro and Power subscribers may enable optional cloud sync, which stores your data in Google Firebase Firestore to enable cross-device access. In mainland China, where Google services are not directly reachable, sync requests are relayed through a Pockyt-operated proxy hosted on Tencent Cloud (Hong Kong) to the same Firebase storage; the proxy does not retain your data. We do not sell or share your personal financial data with third parties.</p>
+      <p>Pockyt stores your financial data — transactions, cards, budgets, goals, recurring entries, subscriptions, and bill splits — locally on your device. Pro and Power subscribers may enable optional cloud sync, which stores your data in Google Firebase Firestore to enable cross-device access. In mainland China, where Google services are not directly reachable, sync requests are relayed through a Pockyt-operated proxy hosted on Tencent Cloud (Hong Kong) to the same Firebase storage; the proxy does not retain your data. Pockyt does not sell your financial data or send it to ad services.</p>
     </div>
 
     <div class="section">
@@ -268,7 +268,7 @@
 
     <div class="section">
       <h2>4. Camera &amp; Photos</h2>
-      <p>Pockyt requests camera and photo library access solely for receipt capture. Receipt images are processed on-device or sent to Google Gemini for OCR; they are not stored by Pockyt's servers. You may attach receipt photos to transactions; these are stored locally on your device.</p>
+      <p>Pockyt uses camera or photo-library access to capture or import a receipt. Your phone can extract text locally. If you agree to AI processing, the image or its text may be sent for recognition. Attachments stay on your device by default. In versions that offer receipt photo sync, you can turn it on separately to store a cloud copy with your account. Turning it off stops future transfers. Existing cloud copies may remain until account deletion.</p>
     </div>
 
     <div class="section">
@@ -277,8 +277,10 @@
     </div>
 
     <div class="section">
-      <h2>6. Advertising Identifier</h2>
-      <p>Free-tier users may see banner ads served by Google AdMob. On iOS, Pockyt asks for permission (App Tracking Transparency) before using your advertising identifier (IDFA, or the equivalent on Android) to personalize these ads; if you decline, only non-personalized ads are shown. Ads are not shown to paid subscribers and are not shown in mainland China. You may change this at any time through your device's privacy settings (on iOS: Settings → Privacy &amp; Security → Tracking).</p>
+      <h2>6. Ads and Privacy Choices</h2>
+      <p>Where available, people on the free plan may see a Google AdMob banner on Home or choose to watch a video for an extra receipt scan or AI chat credit. Active trials and Pro and Power subscriptions are ad-free. Pockyt also disables ads in mainland China mode.</p>
+      <p>Pockyt checks Google’s consent status before requesting ads. Depending on your region and choices, ads may be personalized. On iOS, personalization also requires permission through Apple’s App Tracking Transparency prompt. If you decline tracking, any ads shown are non-personalized. Where available, choose <strong>Ad privacy choices</strong> in Pockyt Settings. You can also review tracking under <strong>Settings → Privacy &amp; Security → Tracking</strong> on iOS.</p>
+      <p>Google may use IP addresses, device or app identifiers, diagnostics and ad interactions to deliver and measure ads and prevent fraud. Pockyt does not include transaction details, financial balances, receipt images or AI conversations in ad requests. Pockyt records rewarded views to apply credit limits.</p>
     </div>
 
     <div class="section">
@@ -321,7 +323,7 @@
       <p>For questions, feedback, or data deletion requests, please contact us at <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>.</p>
     </div>
 
-    <p class="updated">Last updated: July 2026</p>
+    <p class="updated">Effective 25 December 2026</p>
   </div>
 </div>
 
@@ -336,7 +338,7 @@
 
     <div class="section">
       <h2>1. 我們收集的資訊</h2>
-      <p>Pockyt 將您的財務資料（包括交易紀錄、信用卡、預算、儲蓄目標、定期項目、訂閱及帳單分攤）儲存於您的本機裝置。Pro 及 Power 訂閱用戶可選擇啟用雲端同步功能，將資料安全儲存於 Google Firebase Firestore，以實現跨裝置存取。在中國大陸，由於無法直接連線 Google 服務，同步請求會透過 Pockyt 營運、部署於騰訊雲（香港）的代理伺服器轉發至相同的 Firebase 儲存；該代理不會保留您的資料。我們不會向第三方出售或分享您的個人財務資料。</p>
+      <p>Pockyt 將您的財務資料（包括交易紀錄、信用卡、預算、儲蓄目標、定期項目、訂閱及帳單分攤）儲存於您的本機裝置。Pro 及 Power 訂閱用戶可選擇啟用雲端同步功能，將資料安全儲存於 Google Firebase Firestore，以實現跨裝置存取。在中國大陸，由於無法直接連線 Google 服務，同步請求會透過 Pockyt 營運、部署於騰訊雲（香港）的代理伺服器轉發至相同的 Firebase 儲存。該代理不會保留您的資料。Pockyt 不會出售您的財務資料，也不會將財務資料傳送給廣告服務。</p>
     </div>
 
     <div class="section">
@@ -353,7 +355,7 @@
 
     <div class="section">
       <h2>4. 相機與照片</h2>
-      <p>Pockyt 僅為拍攝收據請求相機和相簿存取權限。收據圖片在裝置本機處理，或傳送至 Google Gemini 進行文字辨識；Pockyt 伺服器不會儲存這些圖片。附加至交易紀錄的收據照片儲存於您的本機裝置。</p>
+      <p>Pockyt 會使用相機或相簿權限拍攝或匯入收據。手機可以在本機辨識文字。若您同意使用 AI 處理，收據圖片或辨識出的文字可能會傳送給辨識服務。收據附件預設儲存在您的裝置上。在支援收據照片同步的版本中，您可以另外開啟此功能，將副本存入雲端帳號。關閉後會停止後續傳輸。已上傳的雲端副本可能會保留至刪除帳號為止。</p>
     </div>
 
     <div class="section">
@@ -362,8 +364,10 @@
     </div>
 
     <div class="section">
-      <h2>6. 廣告識別碼</h2>
-      <p>免費版用戶可能會看到由 Google AdMob 投放的橫幅廣告。在 iOS 上，Pockyt 會先請求權限（App 追蹤透明度），才會使用您的廣告識別碼（IDFA，或 Android 上的同類識別碼）來個人化這些廣告；若您拒絕，則僅顯示非個人化廣告。付費訂閱用戶不會看到廣告，中國大陸亦不顯示廣告。您可隨時在裝置隱私設定中變更此選項（iOS：設定 → 隱私與安全性 → 追蹤）。</p>
+      <h2>6. 廣告及隱私選項</h2>
+      <p>在支援廣告的版本和地區，免費用戶可能會在首頁看到 Google AdMob 橫幅廣告，或可選擇觀看影片以額外獲得一次收據掃描或 AI 聊天額度。試用期間及 Pro、Power 訂閱期間均無廣告。Pockyt 也會在中國大陸模式下停用廣告。</p>
+      <p>Pockyt 會在請求廣告前確認 Google 的同意狀態。廣告是否個人化取決於您的地區及選擇。在 iOS 上，顯示個人化廣告還需要您透過 Apple 的「App 追蹤透明度」提示授權。若您拒絕追蹤，任何顯示的廣告都會是非個人化廣告。若有提供相關選項，您可以在 Pockyt 的設定中選擇<strong>廣告隱私選項</strong>。您也可以在 iOS 的<strong>設定 → 隱私權與安全性 → 追蹤</strong>中查看追蹤權限。</p>
+      <p>Google 可能會使用 IP 位址、裝置或應用程式識別碼、診斷資料和廣告互動紀錄來投放廣告、衡量成效和防範詐騙。Pockyt 的廣告請求不包含交易明細、帳戶餘額、收據圖片或 AI 對話。Pockyt 會記錄獎勵影片的觀看次數，以執行額度上限。</p>
     </div>
 
     <div class="section">
@@ -406,7 +410,7 @@
       <p>如有疑問、意見或資料刪除請求，請發送郵件至 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。</p>
     </div>
 
-    <p class="updated">最後更新：2026 年 7 月</p>
+    <p class="updated">本版自 2026 年 12 月 25 日起生效</p>
   </div>
 </div>
 

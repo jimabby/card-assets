@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen Mobile Privacy Policy</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --ink: #21201c;
+      --ink-soft: #57534e;
+      --ink-faint: #8a857d;
+      --line: #e9e4dc;
+      --hover: #f4f0ea;
+      --accent: #6469c4;
+      --tint: #ebecf8;
+      --shadow: 0 1px 2px rgba(87, 74, 51, 0.05), 0 8px 28px rgba(87, 74, 51, 0.07);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #16150f;
+        --surface: #1e1d17;
+        --ink: #ece9e2;
+        --ink-soft: #b0aba1;
+        --ink-faint: #78736a;
+        --line: #2c2a22;
+        --hover: #262419;
+        --accent: #a3a7e8;
+        --tint: #262838;
+        --shadow: none;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* ── Top nav ── */
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .top-nav a.back {
+      color: var(--ink-soft);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s;
+      flex: 1;
+    }
+    .top-nav a.back:hover { color: var(--ink); }
+    .top-nav .app-label {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .top-nav .app-label img {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      display: block;
+    }
+    .lang-switch {
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .lang-switch > div {
+      display: flex;
+      gap: 3px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px;
+      background: var(--surface);
+    }
+    .lang-switch button {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-faint);
+      background: none;
+      border: none;
+      border-radius: 999px;
+      padding: 3px 11px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .lang-switch button:hover { color: var(--ink); }
+    .lang-switch button.active { background: var(--ink); color: var(--bg); }
+
+    #zh { display: none; }
+
+    /* ── Hero ── */
+    header {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 24px 8px;
+    }
+    header h1 {
+      font-family: 'Fraunces', Georgia, 'PingFang TC', serif;
+      font-size: clamp(30px, 5vw, 42px);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      text-wrap: balance;
+    }
+    header p {
+      margin-top: 14px;
+      font-size: 16.5px;
+      color: var(--ink-soft);
+      max-width: 38em;
+      text-wrap: pretty;
+    }
+
+    /* ── Content ── */
+    .container { max-width: 760px; margin: 40px auto 0; padding: 0 24px 72px; }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px 30px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .section h2 {
+      font-family: 'Fraunces', Georgia, 'PingFang TC', serif;
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .section p { font-size: 15px; color: var(--ink-soft); margin-bottom: 10px; }
+    .section p:last-child { margin-bottom: 0; }
+    .section ul, .section ol { font-size: 15px; color: var(--ink-soft); padding-left: 20px; margin-top: 8px; }
+    .section ul li, .section ol li { margin-bottom: 7px; }
+    .section strong { color: var(--ink); font-weight: 600; }
+
+    .faq-item { margin-bottom: 22px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-item h3 { font-size: 15.5px; font-weight: 600; color: var(--ink); margin-bottom: 5px; }
+    .faq-item p { font-size: 15px; color: var(--ink-soft); }
+
+    .contact-link { color: var(--accent); font-weight: 500; text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+    .contact-link:hover { text-decoration-color: var(--accent); }
+
+    .contact-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 14.5px;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 999px;
+      margin-top: 6px;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .contact-btn:hover { opacity: 0.88; transform: translateY(-1px); }
+    .contact-btn:active { transform: translateY(0) scale(0.98); }
+
+    .callout, .highlight {
+      background: var(--tint);
+      border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      margin: 14px 0;
+    }
+    .note, .disclaimer {
+      background: var(--hover);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 14px;
+      color: var(--ink-soft);
+      margin: 14px 0;
+    }
+
+    .updated { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 36px; }
+
+    site-footer {
+      display: block;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      color: var(--ink-faint);
+      border-top: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+
+<nav class="top-nav">
+  <a class="back" href="../../index.html">&#8592; All apps</a>
+  <span class="app-label">Lumen</span>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <div>
+      <button id="btn-en" onclick="showLang('en')">EN</button>
+      <button id="btn-zh" onclick="showLang('zh')">中文</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════ English -->
+<div id="en">
+  <header><h1>Lumen Mobile Privacy Policy</h1><p>How your music, uploads and account are handled.</p></header>
+  <div class="container">
+    <div class="section">
+      <h2>1. Your account and devices</h2>
+      <p>You can explore supported features as a guest. If you register, Lumen processes sign-in information, your profile and device sessions. Depending on the sign-in method this may include an email address, a password credential, an Apple or Google account identifier, a passkey or a second factor. The app stores session credentials in device secure storage.</p>
+    </div>
+    <div class="section">
+      <h2>2. Music and sharing</h2>
+      <p>Lumen uses your library, listening history, likes, follows, comments, playlists and queue selections for playback, recommendations and collaboration. Public uploads, comments and shared activity may be visible to others. You can adjust activity sharing in Settings. Music saved for offline use and cached content take space on the device.</p>
+    </div>
+    <div class="section">
+      <h2>3. Hosting and optional features</h2>
+      <p>Cloudflare Workers serves requests. Cloudflare D1 stores account and music metadata. Cloudflare R2 stores files such as uploaded audio, artwork and profile pictures. We use service logs and aggregate play counts to operate Lumen, address abuse and resolve technical problems. If you enable notifications, Expo and the device platform process push tokens. Casting sends playback details to the device you select.</p>
+    </div>
+    <div class="section">
+      <h2>4. Plans and payments</h2>
+      <p>Where supported, Apple or Google handles mobile purchases and Stripe handles web payments. We use store records, transaction references and plan status to check benefits, process refunds and manage payouts. Availability varies by version. If you have a recurring subscription, manage it with your original payment provider.</p>
+    </div>
+    <div class="section">
+      <h2>5. Advertising choices</h2>
+      <p>In versions with ads, a signed-in user on a verified free plan may see a non-personalized Google AdMob banner on the upload page. Paid plans and active trials are ad-free. Lumen does not include your uploads, account ID or listening history in ad requests. Where available, revisit ad choices in Settings.</p>
+      <p>When applicable, Google’s consent form lets you review your choices before an ad request. If a required choice is missing, the banner stays hidden. <a class="contact-link" href="https://policies.google.com/privacy" rel="noopener">Google</a> may process IP addresses, device and app identifiers, diagnostics and ad interactions to deliver and measure ads, limit repetition and prevent fraud. This can include an approximate location inferred from your IP address.</p>
+    </div>
+    <div class="section">
+      <h2>6. Retention and deletion</h2>
+      <p>We keep account records while you use the service. Use Settings → Delete account to request deletion. You may need to verify your identity or settle an outstanding balance. If you cannot complete the process, contact us. File cleanup can take additional time. Aggregated statistics, transactions retained for accounting, reports of abuse and copies saved by others may remain. Removing the app alone leaves the account in place.</p>
+    </div>
+    <div class="section">
+      <h2>7. Access, corrections and questions</h2>
+      <p>To request access, correction or deletion, contact <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>. Please leave out passwords, payment details and sensitive attachments. We may need to verify that you own the account.</p>
+    </div>
+    <p class="updated">Effective 25 December 2026</p>
+  </div>
+</div>
+<div id="zh">
+  <header><h1>Lumen 行動版隱私政策</h1><p>瞭解音樂、上傳內容與帳號資料的處理方式。</p></header>
+  <div class="container">
+    <div class="section">
+      <h2>1. 帳號與裝置</h2>
+      <p>您可以訪客身分使用部分功能。註冊後，Lumen 會處理登入資訊、個人檔案及裝置工作階段。依登入方式不同，可能涉及電子郵件、密碼憑證、Apple 或 Google 帳號識別碼、通行密鑰或第二項驗證。應用程式使用裝置的安全儲存區保管工作階段憑證。</p>
+    </div>
+    <div class="section">
+      <h2>2. 音樂與分享</h2>
+      <p>Lumen 使用音樂庫、收聽紀錄、喜歡的內容、追蹤、留言、播放清單和佇列選擇，提供播放、推薦和協作功能。其他人可能看見公開上傳的內容、留言及分享的動態。您可以在設定中調整動態分享。離線音樂與快取會佔用裝置空間。</p>
+    </div>
+    <div class="section">
+      <h2>3. 託管與選用功能</h2>
+      <p>Cloudflare Workers 處理網路請求，D1 儲存帳號與音樂中繼資料，R2 儲存上傳的音訊、封面與頭像等檔案。我們使用服務紀錄和彙總播放次數維護服務、處理濫用並排除故障。若啟用通知，Expo 和裝置平台會處理推播權杖。投放播放內容時，所選裝置會收到播放資訊。</p>
+    </div>
+    <div class="section">
+      <h2>4. 方案與付款</h2>
+      <p>在支援付款的版本，Apple 或 Google 處理行動版購買，Stripe 處理網頁付款。我們使用商店紀錄、交易參考資料與方案狀態確認權益、辦理退款和管理款項。各版本提供的功能有所不同。若有定期訂閱，請透過原付款平台管理。</p>
+    </div>
+    <div class="section">
+      <h2>5. 廣告選擇</h2>
+      <p>在支援廣告的版本中，已登入且確認為免費方案的使用者，可能會在上傳頁面看見 Google AdMob 非個人化橫幅。付費和有效試用期間免廣告。Lumen 不會把上傳內容、帳號識別碼或收聽紀錄加入廣告請求。您可以在適用時從設定重新查看廣告選擇。</p>
+      <p>在適用地區，Google 會在請求廣告前提供同意表單。若缺少必要的選擇，橫幅會保持隱藏。<a class="contact-link" href="https://policies.google.com/privacy" rel="noopener">Google</a> 可能處理 IP 位址、裝置及應用程式識別碼、診斷資訊與廣告互動資料，以投放廣告、衡量成效、限制重複顯示及防止詐欺，並可能由 IP 位址推估大致位置。</p>
+    </div>
+    <div class="section">
+      <h2>6. 保存與刪除</h2>
+      <p>使用服務期間會保留帳號資料。請在設定中選擇刪除帳號，依提示確認身分或結清未付款項。若無法完成，請聯絡我們。檔案清理可能需要額外時間。彙總統計、會計所需交易紀錄、濫用檢舉與他人已儲存的副本可能保留。只移除應用程式會保留帳號。</p>
+    </div>
+    <div class="section">
+      <h2>7. 存取、更正與聯絡</h2>
+      <p>如需查閱、更正或刪除資料，請聯絡 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。請勿附上密碼、付款資料或敏感附件。我們可能需要確認帳號歸屬。</p>
+    </div>
+    <p class="updated">本版自 2026 年 12 月 25 日起生效</p>
+  </div>
+</div>
+<site-footer>&copy; 2026 Lumen. All rights reserved.</site-footer>
+
+<script>
+  function showLang(lang) {
+    document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
+    document.getElementById('zh').style.display = lang === 'zh' ? 'block' : 'none';
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    if (saved) showLang(saved);
+    else if ((navigator.language || '').startsWith('zh')) showLang('zh');
+    else showLang('en');
+  })();
+</script>
+</body>
+</html>

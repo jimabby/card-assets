@@ -255,16 +255,17 @@
       <ul>
         <li><strong>Account information</strong> — if you sign in with Google or Apple, we receive your name and email address from that provider for account creation.</li>
         <li><strong>Spin history</strong> — the modes you spin, results, saved favourites, and visited places (with optional notes).</li>
-        <li><strong>Wooden Fish (木鱼) data</strong> — merit count, daily streak, and fortune lot history.</li>
+        <li><strong>Wooden Fish (木鱼) data</strong> — merit count, daily streak, fortune lot history and sitting records.</li>
         <li><strong>Achievement badges and stats</strong> — progress across categories.</li>
         <li><strong>App preferences</strong> — default search radius, theme, language, and reminder settings.</li>
       </ul>
       <p>Data is stored locally on your device. If you sign in, data is optionally synced to Firebase Firestore.</p>
+      <p><strong>Optional health records.</strong> Saving timed sittings is off by default. If you turn it on in Settings and grant permission, Twirl writes the start and end of a sitting to Apple Health or Health Connect as a mindfulness session. Twirl does not request access to read your health records. Turn the setting off to stop future writes. You can manage existing entries in your health app.</p>
     </div>
 
     <div class="section">
       <h2>2. Location</h2>
-      <p>The Spin feature uses your device location to find nearby places. Location is requested only when you use Spin and is used solely to query the Google Places API for results near you. Your location is not stored by Twirl's servers. You can use the Wooden Fish and other non-location features without granting location permission.</p>
+      <p>You can use the wooden fish or spin for ideas without giving Twirl location access. Live searches and weather requests use a location you select or, with permission, your device location. Saved places and plans may include venue coordinates. If you enable <strong>Detect arrivals</strong>, Twirl asks for background location permission to check arrival at planned stops on your phone. You can turn this off in Settings.</p>
     </div>
 
     <div class="section">
@@ -274,27 +275,29 @@
 
     <div class="section">
       <h2>4. AI Features (Gemini)</h2>
-      <p>The optional AI Ranking feature uses Google Gemini to re-order place results based on your spin history and preferences. When used, your relevant history is sent to Gemini for processing. AI ranking is available via a daily free credit, rewarded ads, or a membership subscription. We do not permanently store your AI ranking requests.</p>
+      <p>When you use AI Ranking, Twirl sends selected and recent categories, place details and preference signals to a service that uses Google Gemini to sort results. Your plan sets a daily allowance. Where available, you can choose to watch a rewarded ad for an extra ranking.</p>
     </div>
 
     <div class="section">
       <h2>5. Authentication</h2>
-      <p>Twirl supports Google Sign-In and Apple Sign-In. Signing in is optional — you can use the full app without an account and all data will be stored locally. Signing in enables optional Firestore cloud sync so your history and favourites are preserved across devices.</p>
+      <p>You can use Twirl as a guest. Twirl may use a guest account identifier to manage limits, purchases and rewards. Signing in with Google or Apple enables cloud sync for supported records such as favourites and history.</p>
     </div>
 
     <div class="section">
-      <h2>6. China Region (Aliyun)</h2>
-      <p>For users in mainland China, Twirl uses an Aliyun-backed sync path as an alternative to Firebase. If you are in mainland China and have cloud sync enabled, your data may be stored on Aliyun servers in China in compliance with local regulations.</p>
+      <h2>6. Mainland China</h2>
+      <p>In versions configured for mainland China, Twirl can use a Tencent Cloud relay for supported account and cloud features. Google AdMob ads are disabled in mainland China mode.</p>
     </div>
 
     <div class="section">
       <h2>7. Advertising (AdMob)</h2>
-      <p>Free users may see banner ads and rewarded ads served by Google AdMob. Twirl does <strong>not</strong> track you across other companies' apps or websites: all ads are <strong>non-personalised</strong>, and we do not use the advertising identifier (IDFA/GAID) for ad targeting or show the App Tracking Transparency prompt. AdMob may still process limited device and ad-interaction data for essential purposes such as frequency capping, fraud prevention, and measurement, under Google's privacy policy. Subscribing to membership removes all ads.</p>
+      <p>Where available, free users may see one non-personalised Google AdMob banner below the list of nearby places. A rewarded video loads only when you choose to watch it. <strong>Members and users in an active membership trial see no ads.</strong></p>
+      <p>Twirl checks ad permissions before requesting ads. Where available, review your choices under <strong>Settings → Privacy → Ad privacy choices</strong>. Twirl does not use advertising identifiers to target ads or ask for Apple’s App Tracking Transparency permission.</p>
+      <p>Google may process IP addresses, app and device identifiers, diagnostics and ad interactions to deliver and measure ads and limit fraud. When you request a rewarded video, Twirl sends an account identifier, which may be a guest identifier, to AdMob. Google returns it with a signed transaction record so Twirl can verify the reward, enforce daily limits and prevent duplicate credits. Twirl keeps health records, practice data and your location out of ad requests.</p>
     </div>
 
     <div class="section">
       <h2>8. In-App Purchases</h2>
-      <p>Membership subscriptions are processed by Apple (iOS) or Google Play (Android). We do not receive or store your payment card details. Purchase history is managed by the respective platform.</p>
+      <p>Apple or Google Play processes membership subscriptions. Twirl uses store transaction details, purchase tokens and your Twirl account identifier to verify membership and restore purchases. Twirl does not receive your payment card details.</p>
     </div>
 
     <div class="section">
@@ -304,7 +307,7 @@
 
     <div class="section">
       <h2>10. Data Security</h2>
-      <p>Cloud-synced data is protected by Firebase (or Aliyun) security rules that ensure only you can access your account. All data in transit is encrypted.</p>
+      <p>Twirl uses authenticated connections and access rules for account records. In versions that use a regional relay, the relay also checks access to your account.</p>
     </div>
 
     <div class="section">
@@ -317,7 +320,7 @@
       <p>For questions, feedback, or data deletion requests, please contact us at <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>.</p>
     </div>
 
-    <p class="updated">Last updated: July 2026</p>
+    <p class="updated">Effective 25 December 2026</p>
   </div>
 </div>
 
@@ -336,16 +339,17 @@
       <ul>
         <li><strong>帳號資訊</strong> — 若您使用 Google 或 Apple 登入，我們會從該服務商取得您的姓名和電子郵件地址以建立帳號。</li>
         <li><strong>轉盤紀錄</strong> — 您選擇的模式、結果、已儲存的最愛及已造訪地點（含可選備注）。</li>
-        <li><strong>木魚資料</strong> — 功德數、每日連續天數及求籤紀錄。</li>
+        <li><strong>木魚資料</strong>包括功德數、連續練習天數、求籤紀錄及靜坐紀錄。</li>
         <li><strong>成就徽章與統計數據</strong> — 各類別的解鎖進度。</li>
         <li><strong>應用程式偏好設定</strong> — 預設搜尋範圍、主題、語言及提醒設定。</li>
       </ul>
       <p>資料儲存於您的本機裝置。若您登入，資料可選擇性同步至 Firebase Firestore。</p>
+      <p><strong>選用的健康紀錄。</strong>儲存定時靜坐的功能預設關閉。若您在設定中開啟並授權，Twirl 會將靜坐的開始及結束時間寫入 Apple 健康或 Health Connect，記為一段正念練習。Twirl 不會要求讀取您的健康紀錄。關閉這項設定後就會停止寫入。您可在健康應用程式中管理已儲存的紀錄。</p>
     </div>
 
     <div class="section">
       <h2>2. 定位</h2>
-      <p>「轉盤」功能使用您的裝置位置以尋找附近地點。位置資訊僅在您使用轉盤時請求，且僅用於向 Google Places API 查詢您附近的結果。Twirl 的伺服器不會儲存您的位置資訊。不授予定位權限亦可正常使用木魚及其他非定位功能。</p>
+      <p>您不必開啟定位就能使用木魚或轉動轉盤尋找靈感。搜尋附近地點及查詢天氣時，Twirl 會使用您選擇的位置，或經您授權後使用裝置位置。您儲存的地點和行程可能包含地點座標。如果您開啟<strong>偵測抵達</strong>，Twirl 會要求背景定位權限，以便在手機上判斷您是否已抵達行程中的地點。您可以在設定中關閉此功能。</p>
     </div>
 
     <div class="section">
@@ -355,27 +359,29 @@
 
     <div class="section">
       <h2>4. AI 功能（Gemini）</h2>
-      <p>選用的 AI 排名功能使用 Google Gemini，依據您的轉盤紀錄和偏好重新排列地點結果。使用時，您的相關紀錄將傳送至 Gemini 進行處理。AI 排名可透過每日免費積分、獎勵廣告或會員訂閱使用。我們不會永久儲存您的 AI 排名請求。</p>
+      <p>使用 AI 排序時，Twirl 會將您選擇及近期使用的類別、地點詳情和偏好資訊傳送給採用 Google Gemini 的服務來排列搜尋結果。每日上限依方案而定。若有提供獎勵影片，您可自行選擇觀看以額外使用一次 AI 排序。</p>
     </div>
 
     <div class="section">
       <h2>5. 身份驗證</h2>
-      <p>Twirl 支援 Google 登入和 Apple 登入。登入為可選項，您無需帳號即可使用完整應用程式，所有資料將儲存於本機。登入後可啟用 Firestore 雲端同步，讓您的紀錄和最愛在各裝置間保持同步。</p>
+      <p>您可以訪客身分使用 Twirl。Twirl 可能會使用訪客帳號識別碼管理用量、購買項目和獎勵。使用 Google 或 Apple 登入後，您可以將最愛、歷史紀錄等支援的資料同步至雲端。</p>
     </div>
 
     <div class="section">
-      <h2>6. 中國大陸地區（阿里雲）</h2>
-      <p>針對中國大陸用戶，Twirl 使用阿里雲作為 Firebase 的替代同步路徑。若您位於中國大陸且已啟用雲端同步，您的資料可能依據當地法規儲存於中國境內的阿里雲伺服器。</p>
+      <h2>6. 中國大陸地區</h2>
+      <p>在為中國大陸地區設定的版本中，Twirl 可以透過騰訊雲中繼服務提供支援的帳號及雲端功能。中國大陸模式會停用 Google AdMob 廣告。</p>
     </div>
 
     <div class="section">
       <h2>7. 廣告（AdMob）</h2>
-      <p>免費用戶可能會看到由 Google AdMob 投放的橫幅廣告和獎勵廣告。Twirl <strong>不會</strong>跨其他公司的應用程式或網站追蹤您：所有廣告皆為<strong>非個人化</strong>，我們不會使用廣告識別碼（IDFA/GAID）進行廣告投放，也不會顯示 App 追蹤透明度（ATT）授權提示。AdMob 仍可能依據 Google 的隱私政策，處理有限的裝置與廣告互動資料，用於頻率限制、防詐及成效衡量等必要用途。訂閱會員後將移除所有廣告。</p>
+      <p>在支援廣告的版本和地區，免費用戶可能會在附近地點清單下方看到一則 Google AdMob 非個人化橫幅廣告。只有在您主動選擇觀看時，Twirl 才會載入獎勵影片。<strong>會員及會員試用期間均無廣告。</strong></p>
+      <p>Twirl 會在請求廣告前檢查相關權限。若有提供相關選項，您可以在<strong>設定 → 隱私 → 廣告隱私設定</strong>中查看選擇。Twirl 不會使用廣告識別碼鎖定投放對象，也不會要求 Apple 的「App 追蹤透明度」權限。</p>
+      <p>Google 可能會處理 IP 位址、應用程式與裝置識別碼、診斷資料和廣告互動紀錄，用於投放廣告、衡量成效和防範詐騙。當您選擇觀看獎勵影片時，Twirl 會將帳號識別碼傳送給 AdMob，訪客則使用訪客識別碼。Google 會將識別碼連同已簽署的交易紀錄傳回，供 Twirl 驗證獎勵、執行每日上限並避免重複發放。廣告請求不包含健康紀錄、練習資料或您的位置。</p>
     </div>
 
     <div class="section">
       <h2>8. 應用程式內購</h2>
-      <p>會員訂閱透過 Apple（iOS）或 Google Play（Android）處理。我們不會收到或儲存您的付款卡資訊。購買紀錄由各平台管理。</p>
+      <p>Apple 或 Google Play 負責處理會員訂閱。Twirl 會使用商店交易詳情、購買憑證及 Twirl 帳號識別碼確認會員資格和還原購買，不會取得您的付款卡資料。</p>
     </div>
 
     <div class="section">
@@ -385,7 +391,7 @@
 
     <div class="section">
       <h2>10. 資料安全</h2>
-      <p>雲端同步資料受 Firebase（或阿里雲）安全規則保護，確保只有您本人可存取自己的帳號。所有傳輸中的資料均已加密。</p>
+      <p>Twirl 使用身分驗證與存取規則保護帳號紀錄。若版本使用區域中繼服務，該服務也會檢查帳號存取權限。</p>
     </div>
 
     <div class="section">
@@ -398,7 +404,7 @@
       <p>如有疑問、意見或資料刪除請求，請聯絡我們：<a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。</p>
     </div>
 
-    <p class="updated">最後更新：2026 年 7 月</p>
+    <p class="updated">本版自 2026 年 12 月 25 日起生效</p>
   </div>
 </div>
 
