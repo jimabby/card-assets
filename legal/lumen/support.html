@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen Support</title>
+  
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --ink: #21201c;
+      --ink-soft: #57534e;
+      --ink-faint: #8a857d;
+      --line: #e9e4dc;
+      --hover: #f4f0ea;
+      --accent: #6469c4;
+      --tint: #ebecf8;
+      --shadow: 0 1px 2px rgba(87, 74, 51, 0.05), 0 8px 28px rgba(87, 74, 51, 0.07);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #16150f;
+        --surface: #1e1d17;
+        --ink: #ece9e2;
+        --ink-soft: #b0aba1;
+        --ink-faint: #78736a;
+        --line: #2c2a22;
+        --hover: #262419;
+        --accent: #a3a7e8;
+        --tint: #262838;
+        --shadow: none;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* ── Top nav ── */
+    .top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .top-nav a.back {
+      color: var(--ink-soft);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s;
+      flex: 1;
+    }
+    .top-nav a.back:hover { color: var(--ink); }
+    .top-nav .app-label {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+    .top-nav .app-label img {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      display: block;
+    }
+    .lang-switch {
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .lang-switch > div {
+      display: flex;
+      gap: 3px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 2px;
+      background: var(--surface);
+    }
+    .lang-switch button {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-faint);
+      background: none;
+      border: none;
+      border-radius: 999px;
+      padding: 3px 11px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    .lang-switch button:hover { color: var(--ink); }
+    .lang-switch button.active { background: var(--ink); color: var(--bg); }
+
+    #zh { display: none; }
+
+    /* ── Hero ── */
+    header {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 24px 8px;
+    }
+    header h1 {
+      font-family: 'Fraunces', Georgia, 'PingFang TC', serif;
+      font-size: clamp(30px, 5vw, 42px);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      text-wrap: balance;
+    }
+    header p {
+      margin-top: 14px;
+      font-size: 16.5px;
+      color: var(--ink-soft);
+      max-width: 38em;
+      text-wrap: pretty;
+    }
+
+    /* ── Content ── */
+    .container { max-width: 760px; margin: 40px auto 0; padding: 0 24px 72px; }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px 30px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+    .section h2 {
+      font-family: 'Fraunces', Georgia, 'PingFang TC', serif;
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .section p { font-size: 15px; color: var(--ink-soft); margin-bottom: 10px; }
+    .section p:last-child { margin-bottom: 0; }
+    .section ul, .section ol { font-size: 15px; color: var(--ink-soft); padding-left: 20px; margin-top: 8px; }
+    .section ul li, .section ol li { margin-bottom: 7px; }
+    .section strong { color: var(--ink); font-weight: 600; }
+
+    .faq-item { margin-bottom: 22px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-item h3 { font-size: 15.5px; font-weight: 600; color: var(--ink); margin-bottom: 5px; }
+    .faq-item p { font-size: 15px; color: var(--ink-soft); }
+
+    .contact-link { color: var(--accent); font-weight: 500; text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+    .contact-link:hover { text-decoration-color: var(--accent); }
+
+    .contact-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 14.5px;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 11px 22px;
+      border-radius: 999px;
+      margin-top: 6px;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .contact-btn:hover { opacity: 0.88; transform: translateY(-1px); }
+    .contact-btn:active { transform: translateY(0) scale(0.98); }
+
+    .callout, .highlight {
+      background: var(--tint);
+      border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      margin: 14px 0;
+    }
+    .note, .disclaimer {
+      background: var(--hover);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px 18px;
+      font-size: 14px;
+      color: var(--ink-soft);
+      margin: 14px 0;
+    }
+
+    .updated { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 36px; }
+
+    site-footer {
+      display: block;
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 13px;
+      color: var(--ink-faint);
+      border-top: 1px solid var(--line);
+    }
+      .contact-link {overflow-wrap:anywhere} .top-nav {flex-wrap:wrap;gap:.65rem}
+    .section p {overflow-wrap:anywhere}
+  </style>
+</head>
+<body>
+
+<nav class="top-nav">
+  <a class="back" href="https://jimabby.github.io/card-assets/legal/lumen/privacy-policy.html">Privacy / 隱私</a>
+  <span class="app-label">Lumen</span>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <div>
+      <button id="btn-en" onclick="showLang('en')">EN</button>
+      <button id="btn-zh" onclick="showLang('zh')">中文</button>
+    </div>
+  </div>
+</nav>
+
+<div id="en" lang="en">
+  <header><h1>Lumen support</h1><p>Get help with your account, music or plan.</p></header>
+  <div class="container">
+    <div class="section">
+      <h2>Contact us</h2>
+      <p>Email <a class="contact-link" href="mailto:wksunshine@gmail.com?subject=Lumen%20support">wksunshine@gmail.com</a> with the app version, your device model and what happened. Leave out passwords, payment details, verification codes and private files.</p>
+    </div>
+    <div class="section">
+      <h2>Can’t sign in?</h2>
+      <p>Use the same sign-in method you chose when you created the account. If you use a password, choose the password reset option on the sign-in screen. Check your spam folder if the email is missing.</p>
+    </div>
+    <div class="section">
+      <h2>Playback and uploads</h2>
+      <p>Try a different connection and check whether one track or your entire library is affected. A track title and the exact error message help us investigate. Keep the audio file on your device.</p>
+    </div>
+    <div class="section">
+      <h2>Plans and ad choices</h2>
+      <p>Sign in to the Lumen account you used for your original purchase. If your plan is missing, contact us before buying it again. Manage recurring payments through the original store or payment provider. Versions with ads offer ad privacy choices in Settings where available.</p>
+    </div>
+    <div class="section">
+      <h2>Account deletion and reports</h2>
+      <p>To delete your account, open Settings and choose Delete account. If you cannot sign in or complete that step, email us from your registered email address if possible. We may need to confirm account ownership.</p>
+      <p>To report content, send a link to the track or profile and a short description. See our <a class="contact-link" href="https://jimabby.github.io/card-assets/legal/lumen/privacy-policy.html">privacy policy</a> for details on data handling.</p>
+    </div>
+  </div>
+</div>
+<div id="zh" lang="zh-Hant">
+  <header><h1>Lumen 支援</h1><p>帳號、音樂和會員方案常見問題</p></header>
+  <div class="container">
+    <div class="section">
+      <h2>聯絡我們</h2>
+      <p>請寄信至 <a class="contact-link" href="mailto:wksunshine@gmail.com?subject=Lumen%20support">wksunshine@gmail.com</a>，提供應用程式版本、裝置型號和問題描述。請勿附上密碼、付款資料、驗證碼或私人檔案。</p>
+    </div>
+    <div class="section">
+      <h2>無法登入</h2>
+      <p>請使用註冊時的登入方式。若使用密碼，可在登入頁選擇重設密碼。若未收到郵件，請檢查垃圾郵件匣。</p>
+    </div>
+    <div class="section">
+      <h2>播放與上傳</h2>
+      <p>請嘗試切換網路，並確認問題影響單首曲目或整個音樂庫。請附上曲名及錯誤訊息，音訊檔案請保留在裝置中。</p>
+    </div>
+    <div class="section">
+      <h2>會員方案與廣告選擇</h2>
+      <p>請登入原本購買方案時使用的 Lumen 帳號。如果方案沒有顯示，請先聯絡我們，避免重複購買。定期付款可透過原商店或付款服務商管理。有廣告的版本會依地區在設定中提供廣告隱私選擇。</p>
+    </div>
+    <div class="section">
+      <h2>刪除帳號與檢舉</h2>
+      <p>請在設定中選擇刪除帳號。若無法登入或完成刪除，請盡量使用註冊時的電子郵件地址來信。我們可能需要確認帳號歸屬。</p>
+      <p>如需檢舉內容，請附上曲目或個人檔案連結和簡短說明。資料處理方式詳見<a class="contact-link" href="https://jimabby.github.io/card-assets/legal/lumen/privacy-policy.html">隱私權政策</a>。</p>
+    </div>
+  </div>
+</div>
+<site-footer>&copy; 2026 Lumen. All rights reserved.</site-footer>
+
+<script>
+  function showLang(lang) {
+    document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
+    document.getElementById('zh').style.display = lang === 'zh' ? 'block' : 'none';
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    if (saved === 'zh' || saved === 'en') showLang(saved);
+    else if ((navigator.language || '').startsWith('zh')) showLang('zh');
+    else showLang('en');
+  })();
+</script>
+</body>
+</html>
