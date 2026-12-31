@@ -253,34 +253,42 @@
       <h2>1. Information We Collect</h2>
       <p>Twirl collects and stores the following data to provide its features:</p>
       <ul>
-        <li><strong>Account information</strong> — if you sign in with Google or Apple, we receive your name and email address from that provider for account creation.</li>
+        <li><strong>Accounts.</strong> You may sign in with email and password, Apple or Google where available. Firebase Authentication processes sign-in information. We may receive your name, email address and sign-in identifier. Guests can also have an account identifier.</li>
         <li><strong>Spin history</strong> — the modes you spin, results, saved favourites, and visited places (with optional notes).</li>
         <li><strong>Wooden Fish (木鱼) data</strong> — merit count, daily streak, fortune lot history and sitting records.</li>
         <li><strong>Achievement badges and stats</strong> — progress across categories.</li>
         <li><strong>App preferences</strong> — default search radius, theme, language, and reminder settings.</li>
       </ul>
-      <p>Data is stored locally on your device. If you sign in, data is optionally synced to Firebase Firestore.</p>
+      <p>Twirl keeps data on your device. When you sign in to a sync-enabled account, even a free account can back up practice records to Firebase, including merit, streaks, badges, lots and their topics, timed sittings, chant rounds and the names on prayer lamps. These records may reveal personal beliefs. Enter someone else’s name only with permission.</p>
+      <p>Member sync can also include spin history, favourites, visit dates, notes, feedback, itineraries, custom wheels and selected settings. Visit photos, questions written for a lot, sitting reflections and dedications, and lamp intentions stay out of this sync. Backups you export yourself can include them. Keep those copies private.</p>
       <p><strong>Optional health records.</strong> Saving timed sittings is off by default. If you turn it on in Settings and grant permission, Twirl writes the start and end of a sitting to Apple Health or Health Connect as a mindfulness session. Twirl does not request access to read your health records. Turn the setting off to stop future writes. You can manage existing entries in your health app.</p>
     </div>
 
     <div class="section">
       <h2>2. Location</h2>
-      <p>You can use the wooden fish or spin for ideas without giving Twirl location access. Live searches and weather requests use a location you select or, with permission, your device location. Saved places and plans may include venue coordinates. If you enable <strong>Detect arrivals</strong>, Twirl asks for background location permission to check arrival at planned stops on your phone. You can turn this off in Settings.</p>
+      <p>You can use Wooden Fish or spin for ideas without location permission. For nearby searches and weather, choose a location or allow Twirl to use your device location. Looking up a city or address may send the query or coordinates to the device’s geocoding service. You can change device permissions in system settings.</p>
+      <p><strong>Detect arrivals</strong> is optional. If enabled, Twirl requests background location to check planned stops on your device. It can save a stop to favourites and mark it visited. When full sync is active, the saved venue, coordinates and visit date can sync with your account. Turn off arrival detection in Settings to stop future checks.</p>
+      <p>If you add a plan to a calendar, Twirl uses the default calendar or lists writable calendars and adds events you choose. Your calendar provider may sync those events.</p>
     </div>
 
     <div class="section">
-      <h2>3. Google Places API</h2>
-      <p>When you spin, your location and selected category are sent to the Google Places API (New) to retrieve nearby place results. This data is processed by Google under Google's privacy policy. Place results (names, photos, ratings) are displayed in-app and cached temporarily on your device.</p>
+      <h2>3. Places, Weather, Routes and News</h2>
+      <p><strong>Nearby places.</strong> When you search for nearby places online, Twirl can send precise coordinates, a radius and your category or keywords through its service to Google Places. It displays available details such as venue names, locations and ratings. This version does not send searches to Amap. You can also spin using local suggestions.</p>
+      <p><strong>Weather.</strong> This version rounds latitude and longitude to one decimal place (0.1°) on your device before a weather request. Twirl’s weather service also rounds coordinates to one decimal place before contacting WeatherAPI. Older app versions may send a more precise location to Twirl. This rounding applies only to weather.</p>
+      <p><strong>Routes.</strong> When online travel times are available, Twirl checks paid membership and daily limits. For an eligible trip, its service sends Google Routes the precise coordinates of each pair of consecutive stops and the travel mode. Twirl credits Google when it uses these times. If a route or quota is unavailable, Twirl keeps the local estimate for that part of the trip. Saved and shared plans may contain addresses and coordinates.</p>
+      <p><strong>News and history.</strong> Twirl requests an English news feed from NewsData.io through its service and returns titles, sources, categories, publication times and links. This request does not send your coordinates to NewsData.io. The history feature may request events from Wikipedia using the date and language. Opening a story or map can connect you to the publisher or map service, which may receive your IP address and the selected link or destination.</p>
     </div>
 
     <div class="section">
-      <h2>4. AI Features (Gemini)</h2>
-      <p>When you use AI Ranking, Twirl sends selected and recent categories, place details and preference signals to a service that uses Google Gemini to sort results. Your plan sets a daily allowance. Where available, you can choose to watch a rewarded ad for an extra ranking.</p>
+      <h2>4. Sorting nearby places</h2>
+      <p>Twirl sorts places on your device. Online AI ranking is disabled in this version. Twirl does not send your preferences, location or search results to Google Gemini.</p>
     </div>
 
     <div class="section">
-      <h2>5. Authentication</h2>
-      <p>You can use Twirl as a guest. Twirl may use a guest account identifier to manage limits, purchases and rewards. Signing in with Google or Apple enables cloud sync for supported records such as favourites and history.</p>
+      <h2>5. Accounts and Shared Activities</h2>
+      <p>We use account identifiers, including guest identifiers, for authentication, usage limits, membership, rewards, security and reports about inaccurate place information.</p>
+      <p><strong>Rooms.</strong> A signed-in person with the code, including a guest, can read the room record. It can include participant identifiers and labels, votes, suggestions, comments and the result. Share the code privately. Voting lasts up to two hours. The service targets old rooms for cleanup after 24 hours. A closed room can remain readable by code until cleanup completes.</p>
+      <p><strong>Shared trips.</strong> People who join by invitation can see shared itinerary details and changes. Leave the trip or manage access in the app. A plan can remain for other members after you leave or delete your account. Others may keep copies they have already saved.</p>
     </div>
 
     <div class="section">
@@ -290,9 +298,10 @@
 
     <div class="section">
       <h2>7. Advertising (AdMob)</h2>
-      <p>Where available, free users may see one non-personalised Google AdMob banner below the list of nearby places. A rewarded video loads only when you choose to watch it. <strong>Members and users in an active membership trial see no ads.</strong></p>
-      <p>Twirl checks ad permissions before requesting ads. Where available, review your choices under <strong>Settings → Privacy → Ad privacy choices</strong>. Twirl does not use advertising identifiers to target ads or ask for Apple’s App Tracking Transparency permission.</p>
-      <p>Google may process IP addresses, app and device identifiers, diagnostics and ad interactions to deliver and measure ads and limit fraud. When you request a rewarded video, Twirl sends an account identifier, which may be a guest identifier, to AdMob. Google returns it with a signed transaction record so Twirl can verify the reward, enforce daily limits and prevent duplicate credits. Twirl keeps health records, practice data and your location out of ad requests.</p>
+      <p>If you are 18 or older and use the free plan, you can choose to allow one Google AdMob banner below the online list of nearby places. You can decline and keep using Explore. This version has no rewarded videos.</p>
+      <p>Your choice applies to the current account for this app session. Twirl does not collect your birth date. In <strong>Settings → Privacy</strong>, turn banners off or ask to see the choice again on your next search. Members and users in a trial see no ads. Banners stay off during purchases and while membership is uncertain.</p>
+      <p>After you allow banners, Twirl checks Google’s consent status before requesting a G-rated, non-personalized ad. If Google requires a form, it can store your choices separately on this device. Where available, use <strong>Settings → Privacy → Ad privacy choices</strong> to review or withdraw consent. Twirl does not request Apple’s App Tracking Transparency permission.</p>
+      <p>Google may process approximate location inferred from your IP address, app and device identifiers, ad views and interactions, diagnostics and performance data to serve and measure ads and prevent fraud. Twirl keeps account identifiers, health and practice records and GPS coordinates out of banner requests.</p>
     </div>
 
     <div class="section">
@@ -302,17 +311,23 @@
 
     <div class="section">
       <h2>9. Notifications</h2>
-      <p>Twirl can send a daily local notification reminder. This is scheduled on-device and no notification data is sent to any server.</p>
+      <p>Daily reminders are scheduled on your phone. When an account is active, Twirl can sync quiet hours and the time-zone offset so the server can avoid sending room alerts during those hours.</p>
+      <p><strong>Optional room alerts.</strong> Choose Room notifications in a room and allow notifications on this device. Twirl records your account, a random registration identifier, platform, consent time and scope in Firebase. It then registers the device’s Firebase Cloud Messaging (FCM) token and registration time. A replacement token can update that registration. Earlier notification permissions alone do not enable this feature.</p>
+      <p>The host may get an alert when someone joins. Other active participants may get an alert when the result is ready. FCM and, on iOS, Apple Push Notification service carry a generic alert with the event type and room code. The notification omits names, votes, comments and the result itself.</p>
+      <p>Consent lasts up to <strong>90 days</strong>. Choose <strong>Stop alerts</strong> in Room notifications or use the stop option in the room menu. Twirl also requests removal of this registration before sign-out or account deletion. If removal cannot be confirmed, reconnect and retry. An alert already sent may still arrive. The app rechecks system permission when active.</p>
+      <p>Expiry stops new alerts. It does not automatically erase a stored token or grant. If a device stays offline or you uninstall the app, the registration can remain until withdrawal or account cleanup. Contact us for help if you no longer have the device.</p>
     </div>
 
     <div class="section">
-      <h2>10. Data Security</h2>
-      <p>Twirl uses authenticated connections and access rules for account records. In versions that use a regional relay, the relay also checks access to your account.</p>
+      <h2>10. Security and Optional Diagnostics</h2>
+      <p>Twirl uses authentication and access rules for account data. Other participants cannot read your room notification grant or token through a room. Connections to online services expose information such as your IP address.</p>
+      <p>Firebase Analytics and Crashlytics are off by default. In Settings → Privacy, you can manage usage analytics and crash reporting separately. If enabled, the services may receive interaction events, device and app details, installation identifiers, error information and diagnostic logs. Crash reports may include your internal account identifier.</p>
     </div>
 
     <div class="section">
-      <h2>11. Data Deletion</h2>
-      <p>You can clear your local history at any time from Settings → Clear History. To delete your account and all cloud data, open Twirl and go to <strong>Profile → Delete Account</strong>, or see our <a class="contact-link" href="account-deletion.html">Delete Account</a> page. If you can't access the app, contact us at <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>.</p>
+      <h2>11. Retention and Deletion</h2>
+      <p>Use Settings → Clear history to clear local history. To request deletion of your account and synced data, use <strong>Settings → Account → Delete account</strong>. If you cannot access the app, contact us using section 12.</p>
+      <p>Account cleanup covers the profile, synced records, notification registrations, rooms you host and your individual place reports. Aggregate place-quality counts and limited records needed to prevent repeated purchases, referrals or rewards may remain. Records used to prevent duplicate advertising rewards and ownerless trips with no members are eligible for limited cleanup only after a retention period of at least 30 days. Older records can remain longer. Copies you exported, calendar events and health-app entries must be managed separately.</p>
     </div>
 
     <div class="section">
@@ -320,7 +335,7 @@
       <p>For questions, feedback, or data deletion requests, please contact us at <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>.</p>
     </div>
 
-    <p class="updated">Effective 25 December 2026</p>
+    <p class="updated">Effective 31 December 2026</p>
   </div>
 </div>
 
@@ -337,34 +352,42 @@
       <h2>1. 我們收集的資訊</h2>
       <p>Twirl 為提供其功能，會收集並儲存以下資料：</p>
       <ul>
-        <li><strong>帳號資訊</strong> — 若您使用 Google 或 Apple 登入，我們會從該服務商取得您的姓名和電子郵件地址以建立帳號。</li>
+        <li><strong>帳號。</strong>您可視版本使用電子郵件和密碼、Apple 或 Google 登入。Firebase Authentication 會處理登入資訊。我們可能取得姓名、電子郵件地址及登入識別碼。訪客也可能有帳號識別碼。</li>
         <li><strong>轉盤紀錄</strong> — 您選擇的模式、結果、已儲存的最愛及已造訪地點（含可選備注）。</li>
         <li><strong>木魚資料</strong>包括功德數、連續練習天數、求籤紀錄及靜坐紀錄。</li>
         <li><strong>成就徽章與統計數據</strong> — 各類別的解鎖進度。</li>
         <li><strong>應用程式偏好設定</strong> — 預設搜尋範圍、主題、語言及提醒設定。</li>
       </ul>
-      <p>資料儲存於您的本機裝置。若您登入，資料可選擇性同步至 Firebase Firestore。</p>
+      <p>Twirl 會在裝置上儲存資料。登入支援同步的帳號後，即使是免費帳號，也可將練習資料備份到 Firebase，包括功德、連續天數、徽章、籤文紀錄及主題、靜坐、持誦次數和祈福燈上的姓名。這些記錄可能反映個人信仰。請先取得許可才填寫他人姓名。</p>
+      <p>會員同步還可包括轉盤紀錄、收藏、到訪日期、備註、意見、行程、自訂轉盤及部分設定。造訪照片、求籤時填寫的問題、靜坐心得與迴向文、祈福燈心願不參與這項同步，但可能包含在您自行匯出的備份中。請妥善保管副本。</p>
       <p><strong>選用的健康紀錄。</strong>儲存定時靜坐的功能預設關閉。若您在設定中開啟並授權，Twirl 會將靜坐的開始及結束時間寫入 Apple 健康或 Health Connect，記為一段正念練習。Twirl 不會要求讀取您的健康紀錄。關閉這項設定後就會停止寫入。您可在健康應用程式中管理已儲存的紀錄。</p>
     </div>
 
     <div class="section">
       <h2>2. 定位</h2>
-      <p>您不必開啟定位就能使用木魚或轉動轉盤尋找靈感。搜尋附近地點及查詢天氣時，Twirl 會使用您選擇的位置，或經您授權後使用裝置位置。您儲存的地點和行程可能包含地點座標。如果您開啟<strong>偵測抵達</strong>，Twirl 會要求背景定位權限，以便在手機上判斷您是否已抵達行程中的地點。您可以在設定中關閉此功能。</p>
+      <p>您不必授予定位權限就能使用木魚或轉動轉盤找靈感。查詢附近地點或天氣時，可手動選擇位置或允許 Twirl 使用裝置位置。搜尋城市或地址時，裝置的地理編碼服務可能接收查詢文字或座標。您可在系統設定調整權限。</p>
+      <p><strong>偵測抵達</strong>為選用功能。啟用後，Twirl 會請求背景定位，在裝置上判斷是否到達行程中的地點。它可將該地點加入收藏並標記為已造訪。啟用完整同步時，地點、座標及到訪日期可能同步至您的帳號。您可在設定關閉偵測，停止後續檢查。</p>
+      <p>若將行程加入行事曆，Twirl 會使用預設行事曆或列出可寫入的行事曆，加入您選擇的活動。行事曆服務商可能同步這些活動。</p>
     </div>
 
     <div class="section">
-      <h2>3. Google Places API</h2>
-      <p>每次轉動時，您的位置和所選類別將傳送至 Google Places API（新版）以取得附近地點結果。此資料由 Google 依據其隱私政策進行處理。地點結果（名稱、照片、評分）將顯示於應用程式內，並暫時快取於您的裝置。</p>
+      <h2>3. 地點、天氣、路線和新聞</h2>
+      <p><strong>附近地點。</strong>線上搜尋附近地點時，Twirl 可透過自身服務將精確座標、搜尋半徑、類別或關鍵字傳給 Google Places，並顯示可用的地點名稱、位置和評分等資訊。此版本不會將搜尋內容傳給高德地圖。您也可以只使用本機建議轉動轉盤。</p>
+      <p><strong>天氣。</strong>此版本在裝置上先將經緯度四捨五入至小數點後一位（0.1°），再提出天氣查詢。Twirl 的天氣服務也會先將座標取至小數點後一位，才傳給 WeatherAPI。舊版應用程式可能將較精確的位置傳給 Twirl。這項處理僅適用於天氣。</p>
+      <p><strong>路線。</strong>若提供線上交通時間估算，Twirl 會核對付費會員資格及每日額度。行程符合條件時，Twirl 的服務會將相鄰兩站的精確座標和交通方式傳給 Google Routes。採用這些時間時，Twirl 會標示資料來自 Google。若無法取得路線或額度已用完，該路段會保留本機估算。儲存及分享的行程可能包含地址和座標。</p>
+      <p><strong>新聞和歷史。</strong>Twirl 透過自身服務向 NewsData.io 取得英文新聞清單，傳回標題、來源、類別、發布時間及連結。此查詢不會將您的座標傳給 NewsData.io。歷史功能可能依日期及語言向維基百科查詢事件。開啟新聞或地圖時，裝置可能連到出版商或地圖服務商，對方可取得 IP 位址及所選連結或目的地。</p>
     </div>
 
     <div class="section">
-      <h2>4. AI 功能（Gemini）</h2>
-      <p>使用 AI 排序時，Twirl 會將您選擇及近期使用的類別、地點詳情和偏好資訊傳送給採用 Google Gemini 的服務來排列搜尋結果。每日上限依方案而定。若有提供獎勵影片，您可自行選擇觀看以額外使用一次 AI 排序。</p>
+      <h2>4. 附近地點排序</h2>
+      <p>Twirl 在裝置上排列附近地點。此版本未啟用線上 AI 排序。Twirl 不會將您的偏好、位置或搜尋結果傳給 Google Gemini。</p>
     </div>
 
     <div class="section">
-      <h2>5. 身份驗證</h2>
-      <p>您可以訪客身分使用 Twirl。Twirl 可能會使用訪客帳號識別碼管理用量、購買項目和獎勵。使用 Google 或 Apple 登入後，您可以將最愛、歷史紀錄等支援的資料同步至雲端。</p>
+      <h2>5. 帳號和共享活動</h2>
+      <p>我們使用帳號識別碼（包括訪客識別碼）驗證身分、管理用量、會員及獎勵、保護服務，並處理地點資料錯誤回報。</p>
+      <p><strong>線上房間。</strong>已登入且持有房間代碼的人，包括訪客，都能讀取房間記錄。內容可包括參與者識別碼與稱呼、投票、建議、留言及結果。請私下傳遞代碼。投票時間最多兩小時。房間建立滿 24 小時後會列入清理範圍，完成清理前，持有代碼的人仍可能讀取已結束的房間。</p>
+      <p><strong>共同行程。</strong>透過邀請加入的人能查看共享的行程內容及變更。您可在應用程式內退出或管理存取權。退出或刪除帳號後，其他成員可能仍保有該行程及已儲存的副本。</p>
     </div>
 
     <div class="section">
@@ -374,9 +397,10 @@
 
     <div class="section">
       <h2>7. 廣告（AdMob）</h2>
-      <p>在支援廣告的版本和地區，免費用戶可能會在附近地點清單下方看到一則 Google AdMob 非個人化橫幅廣告。只有在您主動選擇觀看時，Twirl 才會載入獎勵影片。<strong>會員及會員試用期間均無廣告。</strong></p>
-      <p>Twirl 會在請求廣告前檢查相關權限。若有提供相關選項，您可以在<strong>設定 → 隱私 → 廣告隱私設定</strong>中查看選擇。Twirl 不會使用廣告識別碼鎖定投放對象，也不會要求 Apple 的「App 追蹤透明度」權限。</p>
-      <p>Google 可能會處理 IP 位址、應用程式與裝置識別碼、診斷資料和廣告互動紀錄，用於投放廣告、衡量成效和防範詐騙。當您選擇觀看獎勵影片時，Twirl 會將帳號識別碼傳送給 AdMob，訪客則使用訪客識別碼。Google 會將識別碼連同已簽署的交易紀錄傳回，供 Twirl 驗證獎勵、執行每日上限並避免重複發放。廣告請求不包含健康紀錄、練習資料或您的位置。</p>
+      <p>年滿 18 歲的免費用戶可以選擇在附近地點的線上搜尋清單下方顯示一則 Google AdMob 橫幅廣告。拒絕後仍可使用探索功能。此版本沒有獎勵影片。</p>
+      <p>您的選擇僅適用於目前帳號及本次使用期間。Twirl 不會收集您的出生日期。您可以在<strong>設定 → 隱私</strong>關閉橫幅廣告，或選擇下次搜尋時再次顯示選項。會員和試用者均無廣告。購買期間或會員資格未確認時，橫幅廣告也會隱藏。</p>
+      <p>允許橫幅廣告後，Twirl 會先確認 Google 的同意狀態，再要求顯示 G 級非個人化廣告。若 Google 要求填寫表單，可能會在裝置上另行儲存您的選擇。若有提供，請在<strong>設定 → 隱私 → 廣告隱私設定</strong>查看或撤回同意。Twirl 不會要求 Apple 的「App 追蹤透明度」權限。</p>
+      <p>Google 可能處理從 IP 位址推算的大致位置、應用程式和裝置識別碼、廣告瀏覽及互動、診斷和效能資料，用於提供和衡量廣告及防範詐騙。Twirl 不會在橫幅廣告請求中加入帳號識別碼、健康記錄、練習資料或 GPS 座標。</p>
     </div>
 
     <div class="section">
@@ -386,17 +410,23 @@
 
     <div class="section">
       <h2>9. 通知</h2>
-      <p>Twirl 可傳送每日本機通知提醒。通知在裝置本機排程，不會向任何伺服器傳送通知資料。</p>
+      <p>每日提醒由手機排程。帳號使用期間，Twirl 可同步靜音時段和時區偏移量，讓伺服器在靜音時段避開房間通知。</p>
+      <p><strong>選用的房間通知。</strong>請在房間中選擇「房間通知」，並允許這部裝置接收通知。Twirl 會在 Firebase 記錄您的帳號、隨機登記識別碼、平台、同意時間與授權範圍，之後才登記裝置的 Firebase Cloud Messaging（FCM）權杖及登記時間。權杖更新時可替換原有登記。先前授予的通知權限不會自動開啟此功能。</p>
+      <p>有人加入時，房主可能收到提醒。結果公布時，仍在場的其他參與者可能收到提醒。FCM 及 iOS 上的 Apple 推播通知服務會傳送一般提示、事件類型及房間代碼。通知不含姓名、投票、留言或結果內容。</p>
+      <p>授權最長為 <strong>90 天</strong>。請在「房間通知」選擇<strong>停止通知</strong>，或在房間選單停止此裝置的通知。Twirl 也會在登出或刪除帳號前要求移除本次登記。若無法確認，請重新連線後重試。已送出的通知仍可能抵達。應用程式回到前景時會重新檢查系統權限。</p>
+      <p>授權到期後停止傳送新通知，但不會自動刪除已儲存的權杖或授權記錄。若裝置長期離線或您已解除安裝，記錄可能保留至撤銷授權或完成帳號清理。若已無法使用該裝置，請聯絡我們。</p>
     </div>
 
     <div class="section">
-      <h2>10. 資料安全</h2>
-      <p>Twirl 使用身分驗證與存取規則保護帳號紀錄。若版本使用區域中繼服務，該服務也會檢查帳號存取權限。</p>
+      <h2>10. 資料安全與選用診斷</h2>
+      <p>Twirl 使用身分驗證和存取規則保護帳號資料。其他參與者無法透過房間讀取您的通知授權或權杖。連線至網路服務會產生 IP 位址等連線資訊。</p>
+      <p>Firebase Analytics 與 Crashlytics 預設關閉。您可在「設定 → 隱私」分別管理使用情形分析和當機回報。啟用後，服務可能接收互動事件、裝置與應用程式資訊、安裝識別碼、錯誤資訊及診斷記錄。當機回報可能包含內部帳號識別碼。</p>
     </div>
 
     <div class="section">
-      <h2>11. 資料刪除</h2>
-      <p>您可隨時從「設定 → 清除紀錄」刪除本機紀錄。如需刪除帳號及所有雲端資料，請開啟 Twirl 並前往<strong>個人資料 → 刪除帳號</strong>，或參閱我們的<a class="contact-link" href="account-deletion.html">刪除帳號</a>頁面。若您無法存取應用程式，請聯絡我們：<a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。</p>
+      <h2>11. 儲存期限與刪除</h2>
+      <p>請在「設定 → 清除紀錄」清除本機歷史紀錄。若要申請刪除帳號及已同步資料，請使用<strong>設定 → 帳號 → 刪除帳號</strong>。無法使用應用程式時，請依第 12 節聯絡我們。</p>
+      <p>帳號清理涵蓋個人檔案、已同步記錄、通知登記、您建立的房間及個人地點回報。彙總地點品質數據及防止重複認領交易、推薦或獎勵所需的有限記錄可能保留。用於防止重複領取廣告獎勵的記錄及無持有人且無成員的行程，至少保留 30 天才符合分批清理條件。較早的記錄可能保留更久。已匯出的副本、行事曆活動及健康應用程式內的記錄須另行管理。</p>
     </div>
 
     <div class="section">
@@ -404,7 +434,7 @@
       <p>如有疑問、意見或資料刪除請求，請聯絡我們：<a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。</p>
     </div>
 
-    <p class="updated">本版自 2026 年 12 月 25 日起生效</p>
+    <p class="updated">2026 年 12 月 31 日起生效。</p>
   </div>
 </div>
 
