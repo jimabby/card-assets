@@ -225,6 +225,26 @@
       color: var(--ink-faint);
       border-top: 1px solid var(--line);
     }
+
+    .desktop-guide { scroll-margin-top: 84px; }
+    .desktop-guide h2 { color: var(--ink); font-size: 23px; }
+    .desktop-guide .eyebrow { color: var(--ink-soft); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 5px; }
+    .desk-row { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; margin-top:16px; }
+    .desk-row button { font: inherit; font-size: 15px; font-weight:600; color:white; background:#464aab; cursor:pointer; border:0; border-radius:10px; min-height:44px; padding:10px 16px; }
+    .desk-row button:hover { background:#363a96; }
+    .desk-row span { font-size:14px; color:var(--ink-soft); }
+    .desktop-guide input { display:block; width:100%; padding:10px; margin-top:10px; color:var(--ink); background:var(--hover); border:1px solid var(--line); border-radius:9px; font:inherit; font-size:16px; }
+    .desktop-guide input[hidden] { display:none; }
+    .desktop-guide details { border-top:1px solid var(--line); margin-top:18px; padding-top:14px; }
+    .desktop-guide summary { cursor:pointer; line-height:1.45; padding: 8px 0; font-weight:600; }
+    .desktop-guide details p { margin-top: 10px; }
+    @media (max-width:540px) {
+      header { padding:30px 18px 0; }
+      .container { margin-top:22px; padding:0 14px 46px; }
+      .section { padding:20px; }
+      .top-nav { padding:12px; gap:6px; }
+      .lang-switch button { white-space:nowrap; padding:6px 9px; }
+    }
   </style>
 </head>
 <body>
@@ -248,6 +268,28 @@
   </header>
 
   <div class="container">
+
+    <section class="section desktop-guide" aria-labelledby="desk-en">
+      <p class="eyebrow">Windows &amp; macOS</p>
+      <h2 id="desk-en">Hiro for Windows and Mac</h2>
+      <p>Desktop installers are not available to download here yet. You can start <strong>Quick Practice</strong> on your phone without a computer or account.</p>
+      <div class="desk-row">
+        <button type="button" data-done="Link copied" data-fallback="Select and copy the link below">Copy desktop guide link</button>
+        <span role="status"></span>
+      </div>
+      <input type="text" hidden readonly value="https://jimabby.github.io/card-assets/legal/hiro/support.html#desktop" aria-label="Desktop guide link" />
+      <details>
+        <summary>Pair your phone for the first time</summary>
+        <p>On your computer, finish the setup wizard first. If you chose <strong>Start practising</strong>, select <strong>Set up the job search</strong> to return to setup. Choose an AI provider and enter your own key, or use a local model with its address and model name. Add a job keyword and a job platform, then finish with <strong>Start Hiro</strong>.</p>
+        <p>Only enter your key in Hiro on your computer. Your provider may charge for use. Pairing does not require a browser.</p>
+        <ol>
+          <li>Connect both devices to the same private Wi-Fi network.</li>
+          <li>On your computer, open Hiro and choose <strong>Settings → Notifications → Mobile App</strong>. Select <strong>Enable mobile companion server</strong>. When it shows <strong>Running</strong>, select <strong>Pair a phone or extension</strong>.</li>
+          <li>On your phone, choose <strong>Desktop (Wi-Fi) → Scan the QR code</strong>. Allow camera access and scan the code on your computer. You can also choose <strong>Enter code manually</strong> and enter the details shown on your computer.</li>
+        </ol>
+        <p>Keep Hiro running on your computer. The code works once and expires after five minutes. Generate a new one if needed. Never share it with anyone.</p>
+      </details>
+    </section>
 
     <div class="section">
       <h2>Contact Us</h2>
@@ -328,6 +370,28 @@
 
   <div class="container">
 
+    <section class="section desktop-guide" aria-labelledby="desk-zh">
+      <p class="eyebrow">Windows &amp; macOS</p>
+      <h2 id="desk-zh">Hiro 電腦版</h2>
+      <p>此頁暫未提供 Windows 或 Mac 安裝檔。您可以在手機上開啟<strong>快速練習</strong>，不必使用電腦或登入帳號。</p>
+      <div class="desk-row">
+        <button type="button" data-done="已複製連結" data-fallback="請選取並複製下方連結">複製電腦版指南連結</button>
+        <span role="status"></span>
+      </div>
+      <input type="text" hidden readonly value="https://jimabby.github.io/card-assets/legal/hiro/support.html#desktop" aria-label="電腦版指南連結" />
+      <details>
+        <summary>第一次配對手機</summary>
+        <p>請先完成電腦版設定。如果您選了 <strong>Start practising</strong>，點選 <strong>Set up the job search</strong> 即可返回設定。選取 AI 服務並輸入自己的金鑰，或填入本機模型位址和模型名稱。至少加入一個職缺關鍵字及一個求職平台，最後按 <strong>Start Hiro</strong>。</p>
+        <p>金鑰只需在電腦版 Hiro 內輸入。服務商可能按用量收費。配對時不需要瀏覽器。</p>
+        <ol>
+          <li>將手機和電腦連接到同一個私人 Wi-Fi 網路。</li>
+          <li>在電腦上開啟 Hiro，依序選擇 <strong>Settings → Notifications → Mobile App</strong>。勾選 <strong>Enable mobile companion server</strong>。顯示 <strong>Running</strong> 後，選擇 <strong>Pair a phone or extension</strong>。</li>
+          <li>在手機上選擇<strong>電腦配對（Wi-Fi）→ 掃描二維碼</strong>，允許相機權限後掃描電腦上的二維碼。也可以選擇<strong>手動輸入配對碼</strong>，依電腦畫面輸入連線資料。</li>
+        </ol>
+        <p>配對時請保持電腦版 Hiro 執行。配對碼只能使用一次，五分鐘後失效，過期請重新產生。請勿與他人分享。</p>
+      </details>
+    </section>
+
     <div class="section">
       <h2>聯絡我們</h2>
       <p>有任何問題、發現 Bug 或想提供意見？歡迎寫信給我們，我們會盡快回覆。</p>
@@ -399,18 +463,46 @@
 </div>
 
 <script>
+  document.querySelectorAll('.desktop-guide').forEach(function (guide) {
+    var button = guide.querySelector('button');
+    var field = guide.querySelector('input');
+    var status = guide.querySelector('[role="status"]');
+    button.addEventListener('click', async function () {
+      try {
+        await navigator.clipboard.writeText(field.value);
+        field.hidden = true;
+        status.textContent = button.dataset.done;
+      } catch (_) {
+        field.hidden = false;
+        field.focus();
+        field.select();
+        status.textContent = button.dataset.fallback;
+      }
+    });
+  });
+  function focusGuide() {
+    if (location.hash === '#desktop' && document.getElementById('desktop')) {
+      document.getElementById('desktop').scrollIntoView({block:'start', behavior:'instant'});
+    }
+  }
+  window.addEventListener('hashchange', focusGuide);
   function showLang(lang) {
+    var old = document.getElementById('desktop');
+    if (old) old.removeAttribute('id');
+    lang = lang === 'zh' ? 'zh' : 'en';
+    document.querySelector('#' + lang + ' .desktop-guide').id = 'desktop';
     document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
     document.getElementById('zh').style.display = lang === 'zh' ? 'block' : 'none';
     document.getElementById('btn-en').classList.toggle('active', lang === 'en');
     document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
     document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
     try { localStorage.setItem('lang', lang); } catch (e) {}
+    focusGuide();
   }
   (function () {
     var saved = null;
     try { saved = localStorage.getItem('lang'); } catch (e) {}
-    if (saved) showLang(saved);
+    if (saved === 'zh' || saved === 'en') showLang(saved);
     else if ((navigator.language || '').startsWith('zh')) showLang('zh');
     else showLang('en');
   })();
