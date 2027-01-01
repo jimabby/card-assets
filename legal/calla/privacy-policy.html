@@ -269,8 +269,8 @@
       <h2>1. The Short Version</h2>
       <ul>
         <li>Firebase stores account records so you can use them on your devices. You can share a limited summary by invitation or create a time-limited web link. See <a class="contact-link" href="#care-circle">Sharing options</a>.</li>
-        <li>In versions with ads, eligible free accounts may see a <strong>non-personalized banner on Home</strong>. Calla Plus removes it. Calla never sends your health data to advertisers, sells it or uses it to select ads.</li>
-        <li>AI chat is off in this version. Calla does not send your records to Gemini for replies.</li>
+        <li>In versions with ads, eligible free accounts may see a <strong>non-personalized banner on Home</strong>. Eligible adults may also choose to watch a video for an extra AI request. Calla Plus removes both ad formats. Calla never sends your health data to advertisers, sells it or uses it to select ads.</li>
+        <li>Online AI is optional. Only the question you approve is sent to Google Cloud Gemini. Keep identifying and health details out of it. See <a class="contact-link" href="#ai">AI questions</a>.</li>
         <li>On each device, choose separately whether to import records from Apple Health or Health Connect and whether to write eligible entries back. See <a class="contact-link" href="#health">Health permissions</a>.</li>
         <li>Use <strong>Settings → Delete account &amp; data</strong> where available. If you cannot start or finish deletion, contact <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>. Please omit health records and passwords.</li>
       </ul>
@@ -323,22 +323,29 @@
       <p>If a reporting service is configured and you enable it, Calla can send <a class="contact-link" href="https://sentry.io" rel="noopener">Sentry</a> a standard signal that a screen failed to render. The app omits account IDs, health entries, screen text and detailed traces. A network request exposes connection information such as an IP address. Reporting is off without a configured endpoint and in privacy mode.</p>
     </div>
 
-    <div class="section">
-      <h2>5. AI Chat Is Off</h2>
-      <p>This version does not offer AI conversations. Calla sends neither new messages nor health summaries to Google Gemini. Turning off chat does not automatically delete older account records. You can contact us about access or deletion.</p>
+    <div class="section" id="ai">
+      <h2>5. Optional AI questions</h2>
+      <p><strong>Your choice each time.</strong> Online AI is off by default. Where supported, sign in with a non-guest account, open your own profile and enable questions with Privacy mode off. Before sending each question, confirm that you are at least 18 and currently in Australia or the United States, and agree to share this question. These are your declarations. We do not use GPS to check them. Decline or turn off questions at any time. Your usual journal and tracking tools remain available.</p>
+      <p><strong>What is shared.</strong> Calla’s server receives your sign-in token, age confirmation, country choice, consent version and the text you approve. It checks eligibility, usage limits and safety. For a permitted question it sends Google Cloud Gemini on Vertex AI the current text with instructions for non-medical reflection. We do not attach account details, saved journal entries, health data, photos or earlier messages. The text itself goes to Google, so leave out names, contact details, medical information and other private details. Automatic filters cannot catch everything.</p>
+      <p><strong>Limits and safety.</strong> Replies can be wrong. Do not use them for diagnosis, treatment or emergencies. The app shows new exchanges in the current session and clears them when you turn off questions or sign out. It does not add them to synced chat history, offline queues, exports or backups. Older saved conversations are separate. You can still clear them or contact us about deletion.</p>
+      <p><strong>Where processing happens.</strong> Google Cloud’s <a class="contact-link" href="https://docs.cloud.google.com/gemini/platform/resources/data-residency" rel="noopener">global endpoint</a> can process requests outside your country. Google may retain flagged prompts for up to 90 days and have authorized staff review them for <a class="contact-link" href="https://docs.cloud.google.com/gemini/platform/models/safety/abuse-monitoring" rel="noopener">abuse prevention</a>. Stopping future requests does not recall data already sent.</p>
+      <p><strong>Usage records.</strong> Calla allows up to five questions a day for free accounts and 20 for verified Plus accounts, with at most two per minute. The app-wide daily limit is 100 requests, including reserved capacity. Daily limits reset at midnight UTC. A request can count if processing starts but no reply arrives. We keep your account ID, counters, time limits and reward checks to manage access and prevent misuse. Minute counters expire after two minutes. Daily and reward records are set to expire within 48 hours, though removal from storage may take longer.</p>
     </div>
 
     <div class="section" id="advertising">
       <h2>6. Advertising</h2>
       <p>Where available, Calla can show one Google AdMob banner at the bottom of Home when your account is confirmed free and you are looking at your own profile. Calla requests only G-rated, non-personalized ads.</p>
       <p>Calla hides the banner in Privacy mode, demo mode and mainland China mode, when viewing another profile or an offline copy, and when the app is locked or inactive. Banners stay hidden during purchases and restores, while a payment is pending and when ownership cannot be confirmed.</p>
+      <p><strong>Optional rewarded video.</strong> Where available on iOS, signed-in adults in Australia or the United States who have used their included free requests can choose a non-personalized Google AdMob video. You can decline and keep using the other features. We ask you to confirm your age group and country, check ad consent and reserve capacity before showing the video. Each verified completion adds one AI request, up to three a day. Unused rewards expire at midnight UTC. Paid users do not see this offer.</p>
+      <p><strong>Reward verification.</strong> Our server issues a one-time code linked to your account. It expires after 15 minutes. We send AdMob only a random code in the custom reward field. We do not provide your account ID, question, health records or location in that field. AdMob returns the code with signed ad and transaction details. We check the signature, time, ad unit and free status before crediting the account. The server keeps a digest of the transaction ID to prevent duplicate credits.</p>
       <ul>
         <li>Calla checks Google’s consent status before requesting an ad. Where required, Google displays a consent form. You can review or change your choices in <strong>Settings → Privacy → Ad privacy settings</strong> when that option is available.</li>
         <li>Calla keeps banners off if it cannot verify the permissions needed to serve an ad. Google’s consent choices do not turn on personalized ads in Calla.</li>
         <li>Google may process your IP address, approximate location, app and device identifiers, ad views and interactions, usage and technical performance data to deliver and measure ads, limit repetition, prevent fraud and improve its SDK. Calla does not request Apple’s App Tracking Transparency permission.</li>
-        <li>Calla does not put account or profile identifiers, health records, journal text, photos, conversations, or data imported from Apple Health or Health Connect in banner requests.</li>
+        <li>Calla does not put account or profile identifiers, health records, journal text, photos, conversations, or data imported from Apple Health or Health Connect in banner or video requests.</li>
         <li>See <a class="contact-link" href="https://policies.google.com/technologies/ads" rel="noopener">Google's advertising notice</a> and <a class="contact-link" href="https://business.safety.google/adsprocessorterms/" rel="noopener">Google's ads processor terms</a> for details.</li>
         <li><strong>Calla Plus</strong> removes ads with a one-time purchase where available. Apple or Google processes payment. Calla checks store records and transaction identifiers to restore purchases and recognise refunds. Calla does not receive your payment card details.</li>
+        <li><strong>Plus and AI access on iOS.</strong> When you use AI features, Calla can send your sign-in token and Apple-signed Plus transaction to Calla’s server to verify the higher allowance. We check the signature, product and revocation status. We store your account ID, a daily digest of the original transaction ID, signing time, revocation status and expiry. We do not store the signed receipt or send it to Gemini or AdMob. Verification lasts at most until midnight UTC. These records are set to expire within 48 hours, with possible cleanup delays. A failed check can limit AI access without removing your existing ad-free purchase.</li>
       </ul>
     </div>
 
@@ -414,7 +421,7 @@
       <p>Questions about this policy: <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a></p>
     </div>
 
-    <p class="updated">Effective 31 December 2026</p>
+    <p class="updated">Effective 1 January 2027</p>
   </div>
 </div>
 
@@ -431,8 +438,8 @@
       <h2>1. 簡要說明</h2>
       <ul>
         <li>Firebase 會儲存帳號記錄，讓您在不同裝置使用。您可以用邀請碼分享範圍受限的摘要，或建立限時網頁連結。詳見<a class="contact-link" href="#care-circle-zh">分享方式</a>。</li>
-        <li>若您的版本支援廣告，符合條件的免費帳號可能會在<strong>首頁看到非個人化橫幅廣告</strong>。Calla Plus 可移除橫幅。Calla 不會將健康資料傳送給廣告商、出售健康資料，或用這些資料選擇廣告。</li>
-        <li>此版本未啟用 AI 聊天。Calla 不會將您的記錄傳送給 Gemini 產生回覆。</li>
+        <li>若您的版本支援廣告，符合條件的免費帳號可能會在<strong>首頁看到非個人化橫幅廣告</strong>。符合條件的成年人也可選擇觀看影片以增加一次 AI 提問。Calla Plus 可移除這兩種廣告。Calla 不會將健康資料傳送給廣告商、出售健康資料，或用這些資料選擇廣告。</li>
+        <li>線上 AI 為選用功能。只有您同意送出的當次問題會傳給 Google Cloud Gemini。請勿輸入可識別身分的資訊或健康資料。詳見<a class="contact-link" href="#ai-zh">AI 提問</a>。</li>
         <li>您可在每部裝置分別決定是否從 Apple 健康或 Health Connect 匯入資料，以及是否寫回符合條件的記錄。詳見<a class="contact-link" href="#health-zh">健康權限</a>。</li>
         <li>在支援的版本中，請前往<strong>設定 → 刪除帳號與資料</strong>。若無法開始或完成刪除，請聯絡 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。請勿附上健康紀錄或密碼。</li>
       </ul>
@@ -485,22 +492,29 @@
       <p>若版本已設定回報服務且您主動開啟，Calla 可向 <a class="contact-link" href="https://sentry.io" rel="noopener">Sentry</a> 傳送固定格式的畫面顯示失敗訊號。應用程式會排除帳號識別碼、健康記錄、畫面文字和詳細追蹤資訊。傳輸時會產生 IP 位址等連線資訊。未設定服務端點或使用隱私模式時不回報。</p>
     </div>
 
-    <div class="section">
-      <h2>5. AI 聊天未啟用</h2>
-      <p>此版本不提供 AI 對話，也不會將新訊息或健康摘要傳送至 Google Gemini。關閉聊天功能不會自動清除舊帳號記錄。如需查閱或刪除，請聯絡我們。</p>
+    <div class="section" id="ai-zh">
+      <h2>5. 選用 AI 提問</h2>
+      <p><strong>每次由您決定。</strong>線上提問預設關閉。在支援的版本中，請使用非訪客帳號登入，選擇本人檔案，並在隱私模式關閉時開啟提問。每次送出前，您須自行確認已滿 18 歲、目前人在澳洲或美國，並同意分享這次的問題。我們不會使用 GPS 核實您的聲明。您可以拒絕或隨時關閉提問，照常使用日記及記錄功能。</p>
+      <p><strong>分享哪些資料。</strong>Calla 伺服器會收到登入權杖、成年確認、所選國家、同意版本及您核准的問題文字，用於檢查資格、額度和安全性。符合條件時，伺服器只會把本次問題及非醫療性自我反思指示，交給 Google Cloud Vertex AI 上的 Gemini。我們不會附上帳號資料、已存日記、健康資料、照片或過往訊息。問題文字本身會傳給 Google，請勿填寫姓名、聯絡方式、醫療資訊或其他私人細節。自動篩選無法辨識所有敏感資料。</p>
+      <p><strong>使用限制與安全。</strong>回覆可能出錯，請勿用於診斷、治療或緊急處置。新問答僅在本次使用期間顯示，關閉提問或登出後清除，不會加入同步對話、離線佇列、匯出檔或備份。舊版已儲存的對話另行處理，仍可自行清除或聯絡我們要求刪除。</p>
+      <p><strong>處理地點。</strong>Google Cloud 的<a class="contact-link" href="https://docs.cloud.google.com/gemini/platform/resources/data-residency" rel="noopener">全球端點</a>可能在您所在國家以外處理請求。為了<a class="contact-link" href="https://docs.cloud.google.com/gemini/platform/models/safety/abuse-monitoring" rel="noopener">防範濫用</a>，Google 可能保留被標記的提示內容最多 90 天，並交由獲授權人員審查。停止使用無法收回已送出的資料。</p>
+      <p><strong>用量記錄。</strong>免費帳號每天最多提問五次，經驗證的 Plus 帳號最多 20 次，每分鐘最多兩次。Calla 全體用戶每日共用 100 次上限，包含預留額度。每日用量於世界協調時間（UTC）午夜重設。若已開始處理但未收到回覆，仍可能計入次數。為管理額度及防止濫用，我們會保留帳號識別碼、計數、時限及獎勵驗證記錄。每分鐘的計數在兩分鐘後到期。每日及獎勵記錄設為 48 小時內到期，實際清理可能延後。</p>
     </div>
 
     <div class="section" id="advertising-zh">
       <h2>6. 廣告</h2>
       <p>若有提供，Calla 會在確認您使用免費帳號且正在查看本人檔案時，於首頁底部顯示一則 Google AdMob 橫幅廣告。Calla 只要求顯示 G 級非個人化廣告。</p>
       <p>使用隱私模式、示範模式或中國大陸模式，查看其他人的檔案或離線副本，以及應用程式已上鎖或不在前景時，Calla 都會隱藏橫幅廣告。購買、還原、等待付款或無法確認購買狀態時，橫幅廣告也會隱藏。</p>
+      <p><strong>自選獎勵影片。</strong>在支援此功能的 iOS 版本，在澳洲或美國已登入的成年免費用戶用完當日內含次數後，可選擇觀看非個人化 Google AdMob 影片。拒絕不影響其他功能。我們會請您先確認已成年及所在國家，檢查廣告同意狀態並預留額度。每次經伺服器確認完成觀看，可增加一次 AI 使用機會，每日最多三次。未使用的獎勵在世界協調時間（UTC）午夜失效。付費用戶不會看到此邀請。</p>
+      <p><strong>獎勵驗證。</strong>伺服器會將您的帳號與一次性代碼配對，效期最長 15 分鐘。傳給 AdMob 的自訂獎勵欄位只有隨機代碼，不包含您的帳號識別碼、提問、健康記錄或位置。AdMob 會回傳代碼及簽署過的廣告和交易資料。我們會核對簽章、時間、廣告單元及免費資格，再將獎勵記入帳號。伺服器會保留交易識別碼的雜湊值，避免重複發放。</p>
       <ul>
         <li>Calla 會在請求廣告前確認 Google 的同意狀態。若有需要，Google 會顯示同意表單。若有提供相關選項，您可以在<strong>設定 → 隱私 → 廣告隱私設定</strong>中查看或變更選擇。</li>
         <li>若無法確認顯示廣告所需的權限，Calla 會隱藏橫幅廣告。Google 的同意選項不會在 Calla 中開啟個人化廣告。</li>
         <li>Google 可能處理 IP 位址、大致位置、應用程式和裝置識別碼、廣告瀏覽與互動、使用情形及技術效能資料，用於投放及衡量廣告、限制重複顯示、防範詐騙及改進服務。Calla 不會要求 Apple 的「App 追蹤透明度」權限。</li>
-        <li>Calla 不會在橫幅廣告請求中加入帳號或檔案識別碼、健康記錄、日記、照片、對話，或從 Apple 健康及 Health Connect 匯入的資料。</li>
+        <li>Calla 不會在橫幅或影片廣告請求中加入帳號或檔案識別碼、健康記錄、日記、照片、對話，或從 Apple 健康及 Health Connect 匯入的資料。</li>
         <li>詳情請參閱 <a class="contact-link" href="https://policies.google.com/technologies/ads" rel="noopener">Google 的廣告說明</a>及 <a class="contact-link" href="https://business.safety.google/adsprocessorterms/" rel="noopener">Google 廣告資料處理條款</a>。</li>
         <li>若有提供，您可一次購買 <strong>Calla Plus</strong> 移除廣告。付款由 Apple 或 Google 處理。Calla 會核對商店記錄和交易識別碼，以還原購買項目及確認退款。Calla 不會取得您的付款卡資料。</li>
+        <li><strong>iOS 上的 Plus 與 AI 額度。</strong>使用 AI 功能時，Calla 可將登入權杖及 Apple 簽署的 Plus 交易傳給 Calla 伺服器，驗證較高額度的資格。我們核對簽章、商品及撤銷狀態，保留帳號識別碼、原始交易識別碼的每日雜湊值、簽署時間、撤銷狀態及有效期。不會儲存完整的簽署交易，也不會將其傳給 Gemini 或 AdMob。資格最遲在 UTC 午夜失效。記錄設為 48 小時內到期，實際清理可能延後。驗證失敗可能限制 AI 額度，但不會取消已享有的免廣告權益。</li>
       </ul>
     </div>
 
@@ -576,7 +590,7 @@
       <p>關於本政策的問題，請聯絡：<a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a></p>
     </div>
 
-    <p class="updated">2026 年 12 月 31 日起生效。</p>
+    <p class="updated">2027 年 1 月 1 日起生效。</p>
   </div>
 </div>
 
