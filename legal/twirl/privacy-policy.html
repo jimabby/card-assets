@@ -279,9 +279,13 @@
       <p><strong>News and history.</strong> Twirl requests an English news feed from NewsData.io through its service and returns titles, sources, categories, publication times and links. This request does not send your coordinates to NewsData.io. The history feature may request events from Wikipedia using the date and language. Opening a story or map can connect you to the publisher or map service, which may receive your IP address and the selected link or destination.</p>
     </div>
 
-    <div class="section">
+    <div class="section" id="ai">
       <h2>4. Sorting nearby places</h2>
-      <p>Twirl sorts places on your device. Online AI ranking is disabled in this version. Twirl does not send your preferences, location or search results to Google Gemini.</p>
+      <p><strong>On your device by default.</strong> You can keep the usual local order. Where supported, signed-in users can choose Gemini for one list. Twirl first checks your account and app integrity and requests a short-lived permission code from its server. Confirm you are at least 18 and currently in Australia or the United States, then decide whether to share this list’s details. These are your own declarations. If you decline or the request fails, you can still use local sorting. Nearby searches may still use the services in section 3.</p>
+      <p><strong>What is shared.</strong> Twirl checks your sign-in, app verification, one-time code, age confirmation, country choice and consent version. Twirl’s server sends Google Cloud Gemini on Vertex AI the activity type, temporary item numbers, distance and price ranges, ratings, opening status, whether you have visited, likes or dislikes, preferred or avoided price ranges, and reply language. This helps order the list and explain each recommendation. The AI request omits place names, original place IDs, precise locations, notes, account details and full visit history. Suggestions can be wrong. Check details before you go.</p>
+      <p><strong>Where processing happens.</strong> Google Cloud’s <a class="contact-link" href="https://docs.cloud.google.com/gemini/platform/resources/data-residency" rel="noopener">global endpoint</a> can process requests outside your country. Google may retain flagged prompts for up to 90 days and have authorized staff review them for <a class="contact-link" href="https://docs.cloud.google.com/gemini/platform/models/safety/abuse-monitoring" rel="noopener">abuse prevention</a>. Stopping future requests does not recall data already sent.</p>
+      <p><strong>Usage and storage.</strong> The one-time permission lasts up to 60 seconds. We do not save your age or country declaration in the ranking ledger. We keep your latest account-linked usage and delivery counts, short-lived authorization and reward records, and app-wide usage totals. We do not save an AI conversation or list of prompts in your account. Expired permissions stop working even if the record remains until replacement or cleanup.</p>
+      <p>Free accounts can request up to five rankings a day and members up to 20. The app-wide daily limit is 100 requests, including reserved capacity. Daily allowances reset at midnight UTC. A request interrupted during processing may still count toward a service limit.</p>
     </div>
 
     <div class="section">
@@ -298,10 +302,12 @@
 
     <div class="section">
       <h2>7. Advertising (AdMob)</h2>
-      <p>If you are 18 or older and use the free plan, you can choose to allow one Google AdMob banner below the online list of nearby places. You can decline and keep using Explore. This version has no rewarded videos.</p>
-      <p>Your choice applies to the current account for this app session. Twirl does not collect your birth date. In <strong>Settings → Privacy</strong>, turn banners off or ask to see the choice again on your next search. Members and users in a trial see no ads. Banners stay off during purchases and while membership is uncertain.</p>
+      <p>If you are 18 or older and use the free plan, you can choose to allow one Google AdMob banner below the online list of nearby places. You can decline and keep using Explore.</p>
+      <p><strong>Optional rewarded video.</strong> Where available on iOS, signed-in adults in Australia or the United States who have used their included free requests can choose a non-personalized Google AdMob video. You can decline and keep using the other features. We ask you to confirm your age group and country, check ad consent and reserve capacity before showing the video. Each verified completion adds one AI request, up to three a day. Unused rewards expire at midnight UTC. Paid users do not see this offer.</p>
+      <p><strong>Reward verification.</strong> Our server issues a one-time code linked to your account. It expires after 15 minutes. We send AdMob only a random code in the custom reward field. We do not provide your account ID, place preferences, health or practice records, or coordinates in that field. AdMob returns the code with signed ad and transaction details. We check the signature, time, ad unit and free status before crediting the account. The server keeps a digest of the transaction ID to prevent duplicate credits.</p>
+      <p>Your banner choice applies to the current account for this app session. Twirl does not collect your birth date. In <strong>Settings → Privacy</strong>, turn banners off or ask to see the choice again on your next search. Members and users in a trial see no ads. Banners stay off during purchases and while membership is uncertain.</p>
       <p>After you allow banners, Twirl checks Google’s consent status before requesting a G-rated, non-personalized ad. If Google requires a form, it can store your choices separately on this device. Where available, use <strong>Settings → Privacy → Ad privacy choices</strong> to review or withdraw consent. Twirl does not request Apple’s App Tracking Transparency permission.</p>
-      <p>Google may process approximate location inferred from your IP address, app and device identifiers, ad views and interactions, diagnostics and performance data to serve and measure ads and prevent fraud. Twirl keeps account identifiers, health and practice records and GPS coordinates out of banner requests.</p>
+      <p>Google may process approximate location inferred from your IP address, app and device identifiers, ad views and interactions, diagnostics and performance data to serve and measure ads and prevent fraud. Twirl keeps account identifiers, health and practice records and GPS coordinates out of banner and video requests.</p>
     </div>
 
     <div class="section">
@@ -335,7 +341,7 @@
       <p>For questions, feedback, or data deletion requests, please contact us at <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>.</p>
     </div>
 
-    <p class="updated">Effective 31 December 2026</p>
+    <p class="updated">Effective 1 January 2027</p>
   </div>
 </div>
 
@@ -378,9 +384,13 @@
       <p><strong>新聞和歷史。</strong>Twirl 透過自身服務向 NewsData.io 取得英文新聞清單，傳回標題、來源、類別、發布時間及連結。此查詢不會將您的座標傳給 NewsData.io。歷史功能可能依日期及語言向維基百科查詢事件。開啟新聞或地圖時，裝置可能連到出版商或地圖服務商，對方可取得 IP 位址及所選連結或目的地。</p>
     </div>
 
-    <div class="section">
+    <div class="section" id="ai-zh">
       <h2>4. 附近地點排序</h2>
-      <p>Twirl 在裝置上排列附近地點。此版本未啟用線上 AI 排序。Twirl 不會將您的偏好、位置或搜尋結果傳給 Google Gemini。</p>
+      <p><strong>預設在裝置上排序。</strong>您可以沿用本機排序。在支援的版本中，已登入的用戶可選擇使用 Gemini 排列本次清單。Twirl 會先檢查帳號及應用程式完整性，並向伺服器要求短效許可碼。您須自行確認已滿 18 歲、目前人在澳洲或美國，再決定是否分享本次清單的資料。若拒絕或請求失敗，仍可使用本機排序。搜尋附近地點仍可能使用第 3 節所列的服務。</p>
+      <p><strong>分享哪些資料。</strong>Twirl 會核對登入資訊、應用程式驗證、一次性代碼、成年確認、所選國家及同意版本。為排列清單及說明推薦理由，Twirl 伺服器會將活動類型、臨時項目編號、距離及價格區間、評分、營業狀態、是否到訪、喜歡或不喜歡、偏好或避開的價位和回覆語言，傳給 Google Cloud Vertex AI 上的 Gemini。AI 請求不會附上地點名稱、原始地點識別碼、精確位置、筆記、帳號資料或完整到訪記錄。推薦可能出錯，出發前請自行核對。</p>
+      <p><strong>處理地點。</strong>Google Cloud 的<a class="contact-link" href="https://docs.cloud.google.com/gemini/platform/resources/data-residency" rel="noopener">全球端點</a>可能在您所在國家以外處理請求。為了<a class="contact-link" href="https://docs.cloud.google.com/gemini/platform/models/safety/abuse-monitoring" rel="noopener">防範濫用</a>，Google 可能保留被標記的提示內容最多 90 天，並交由獲授權人員審查。停止使用無法收回已送出的資料。</p>
+      <p><strong>用量與儲存。</strong>一次性許可最長有效 60 秒。排序用量記錄不會保存您對年齡及所在國家的聲明。我們會保留與帳號關聯的最近一期用量與交付計數、短效許可、獎勵記錄及全體用戶的用量總計。帳號內不會儲存 AI 對話或提示清單。許可一旦到期即失效，即使相關記錄要到下次覆寫或清理時才會移除。</p>
+      <p>免費帳號每日最多可使用五次排序，會員最多 20 次。Twirl 全體用戶每日共用 100 次上限，包含預留額度。每日額度於世界協調時間（UTC）午夜重設。若處理途中中斷，仍可能計入服務上限。</p>
     </div>
 
     <div class="section">
@@ -397,10 +407,12 @@
 
     <div class="section">
       <h2>7. 廣告（AdMob）</h2>
-      <p>年滿 18 歲的免費用戶可以選擇在附近地點的線上搜尋清單下方顯示一則 Google AdMob 橫幅廣告。拒絕後仍可使用探索功能。此版本沒有獎勵影片。</p>
-      <p>您的選擇僅適用於目前帳號及本次使用期間。Twirl 不會收集您的出生日期。您可以在<strong>設定 → 隱私</strong>關閉橫幅廣告，或選擇下次搜尋時再次顯示選項。會員和試用者均無廣告。購買期間或會員資格未確認時，橫幅廣告也會隱藏。</p>
+      <p>年滿 18 歲的免費用戶可以選擇在附近地點的線上搜尋清單下方顯示一則 Google AdMob 橫幅廣告。拒絕後仍可使用探索功能。</p>
+      <p><strong>自選獎勵影片。</strong>在支援此功能的 iOS 版本，在澳洲或美國已登入的成年免費用戶用完當日內含次數後，可選擇觀看非個人化 Google AdMob 影片。拒絕不影響其他功能。我們會請您先確認已成年及所在國家，檢查廣告同意狀態並預留額度。每次經伺服器確認完成觀看，可增加一次 AI 使用機會，每日最多三次。未使用的獎勵在世界協調時間（UTC）午夜失效。付費用戶不會看到此邀請。</p>
+      <p><strong>獎勵驗證。</strong>伺服器會將您的帳號與一次性代碼配對，效期最長 15 分鐘。傳給 AdMob 的自訂獎勵欄位只有隨機代碼，不包含您的帳號識別碼、地點偏好、健康或練習記錄、座標。AdMob 會回傳代碼及簽署過的廣告和交易資料。我們會核對簽章、時間、廣告單元及免費資格，再將獎勵記入帳號。伺服器會保留交易識別碼的雜湊值，避免重複發放。</p>
+      <p>您的橫幅廣告選擇僅適用於目前帳號及本次使用期間。Twirl 不會收集您的出生日期。您可以在<strong>設定 → 隱私</strong>關閉橫幅廣告，或選擇下次搜尋時再次顯示選項。會員和試用者均無廣告。購買期間或會員資格未確認時，橫幅廣告也會隱藏。</p>
       <p>允許橫幅廣告後，Twirl 會先確認 Google 的同意狀態，再要求顯示 G 級非個人化廣告。若 Google 要求填寫表單，可能會在裝置上另行儲存您的選擇。若有提供，請在<strong>設定 → 隱私 → 廣告隱私設定</strong>查看或撤回同意。Twirl 不會要求 Apple 的「App 追蹤透明度」權限。</p>
-      <p>Google 可能處理從 IP 位址推算的大致位置、應用程式和裝置識別碼、廣告瀏覽及互動、診斷和效能資料，用於提供和衡量廣告及防範詐騙。Twirl 不會在橫幅廣告請求中加入帳號識別碼、健康記錄、練習資料或 GPS 座標。</p>
+      <p>Google 可能處理從 IP 位址推算的大致位置、應用程式和裝置識別碼、廣告瀏覽及互動、診斷和效能資料，用於提供和衡量廣告及防範詐騙。Twirl 不會在橫幅或影片廣告請求中加入帳號識別碼、健康記錄、練習資料或 GPS 座標。</p>
     </div>
 
     <div class="section">
@@ -434,7 +446,7 @@
       <p>如有疑問、意見或資料刪除請求，請聯絡我們：<a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。</p>
     </div>
 
-    <p class="updated">2026 年 12 月 31 日起生效。</p>
+    <p class="updated">2027 年 1 月 1 日起生效。</p>
   </div>
 </div>
 
