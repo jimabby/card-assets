@@ -246,23 +246,26 @@
   <div class="container">
     <div class="section">
       <h2>1. Accounts and records</h2>
-      <p>Little Mirrors uses Firebase to manage guest or signed-in accounts and store entries. Depending on the features you use, these include pregnancy dates, symptoms, mood, reminders, baby journals, kick counts, contractions, notes and photos. Some records are cached on your device. Account linking may involve an email address or a sign-in provider.</p>
+      <p>Little Mirrors uses Firebase for guest and signed-in accounts. You may choose an email address or another sign-in provider. Depending on the features you use, account records can include a name, pregnancy dates, symptoms, mood, reminders, baby journals, kick counts, contractions, notes and sharing permissions. Some records are cached on your device. The journal may sync a photo entry’s date, week and local file reference. This version does not upload the photo itself.</p>
     </div>
     <div class="section">
       <h2>2. Health and device permissions</h2>
-      <p>If you authorize Apple Health access, the app can import weight and blood pressure readings. You can revoke access in your device settings. Camera and photo permissions let you choose images. With notifications enabled, platform providers may process a push token. Diagnostic information may be used to troubleshoot failures.</p>
+      <p>If you choose, Little Mirrors can import weight and blood pressure from Apple Health or Health Connect. The app saves imported values, dates and sample identifiers in your private Firebase log to avoid duplicate entries. It only reads from the health service. You can withdraw permission in device settings. Camera and photo permissions let you add pictures to your local journal. The Lumi voice setting selects a writing style. It does not record audio or use the microphone. Notifications can use a device token. Firebase receives basic app usage and diagnostic information. We exclude health entries and journal text from analytics and advertising.</p>
     </div>
     <div class="section">
       <h2>3. AI features</h2>
-      <p>If you use Lumi, check a label or request an image preview, the selected text, prompt context or images, including ultrasound or parent photos you choose, can be sent to Google Gemini through Firebase for processing. Some versions may route these requests through a Tencent Cloud relay in Hong Kong. You can skip these features. AI results are for general information or illustration only.</p>
+      <p>Lumi offers optional words of encouragement to signed-in adults currently in Australia or the United States. Before each request, you confirm your age, country and consent. Cancel to use the local daily card instead. Little Mirrors checks your account, app authenticity, country and purchase status, and stores daily usage counts. Only your language and tone choices are included in a fixed prompt to Google Cloud Vertex AI (Gemini). Google may process it globally and retain content to prevent abuse. We send no names, account identifiers, pregnancy or health records, children’s details, photos, medication searches or journal entries to the model.</p>
+      <p>Each reply is shown on the current screen. Little Mirrors does not save a conversation. You can clear the reply and decline future requests. A request already sent cannot be recalled. Usage counters reset at midnight UTC and account counters are removed with your account. Lumi does not offer medical advice. Food checklists and medication question templates work locally. You can separately choose to save a question to your account.</p>
     </div>
     <div class="section">
       <h2>4. Sharing, backups and purchases</h2>
-      <p>Enabling backup can copy selected media to cloud storage. A partner can access content you choose to share. Disconnecting a partner cannot recall copies they have already saved. The app may process store transaction references, purchase status, credits and referral rewards to provide and restore benefits. Apple or Google handles store payments.</p>
+      <p>Optional AI koala portraits are separate from free stickers and Premium. Where available, only signed-in adults currently in Australia or the US can request a portrait. Before each drawing, you confirm your age and country and choose whether to proceed. We send a preset animal and art style prompt to Google Cloud Vertex AI (Gemini). It may be processed globally and retained for abuse prevention. No photos, scans, personal messages, child or health information, account identifiers or payment details are sent to the model.</p>
+      <p>Little Mirrors uses your authenticated account, app verification, country selection, selected style, random purchase and delivery references and store order status to apply limits, credit purchases and prevent duplicates. Credits stay with the account until used, refunded or deleted. A generated portrait is temporarily stored for collection for 15 minutes. Retrieval stops at expiry. Automatic removal from the server can take longer. An unfinished delivery hold is released at expiry. A local preview can be cached and you may save a copy using the system share sheet. We keep the transaction and delivery status with your account, separately from the image.</p>
+      <p>Photo backup is disabled. Free stickers are made locally without photos. You can use the system share sheet to send a sticker or export records to a destination of your choice. Review the content and destination first. Approved partners see only the information you authorize. Disconnecting cannot recall copies already saved. We use store product and transaction references, purchase status and credit balances to provide and restore benefits, prevent duplicate credits and process refunds. Apple or Google handles payments.</p>
     </div>
     <div class="section">
       <h2>5. Optional advertising</h2>
-      <p>In versions with ads, adults aged 18 or older on a verified free plan can choose to show one non-personalized Google AdMob banner on the About page. You can skip it and keep using the app. Paid and trial plans have no ads. Use About or Privacy to revisit your choices when available. Little Mirrors excludes pregnancy and health records, journal content, photos and AI prompts from ad requests.</p>
+      <p>In versions with ads, adults aged 18 or older on a verified free plan can choose to show one non-personalized Google AdMob banner on the About page. You can skip it and keep using the app. Paid plans have no ads. Use About or Privacy to revisit your choices when available. Little Mirrors excludes pregnancy and health records, journal content, photos and AI prompts from ad requests.</p>
       <p>When applicable, Google’s consent form lets you review your choices before an ad request. If a required choice is missing, the banner stays hidden. <a class="contact-link" href="https://policies.google.com/privacy" rel="noopener">Google</a> may process IP addresses, device and app identifiers, diagnostics and ad interactions to deliver and measure ads, limit repetition and prevent fraud. This can include an approximate location inferred from your IP address.</p>
     </div>
     <div class="section">
@@ -273,7 +276,7 @@
       <h2>7. Access, corrections and questions</h2>
       <p>To request access, correction or deletion, contact <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>. Please leave out passwords, payment details and sensitive attachments. We may need to verify that you own the account.</p>
     </div>
-    <p class="updated">Effective 25 December 2026</p>
+    <p class="updated">Effective 1 January 2027</p>
   </div>
 </div>
 <div id="zh">
@@ -281,23 +284,26 @@
   <div class="container">
     <div class="section">
       <h2>1. 帳號與記錄</h2>
-      <p>Little Mirrors 使用 Firebase 管理訪客或已登入的帳號並儲存記錄。依照所用功能，資料可能包括孕期日期、症狀、心情、提醒、寶寶日記、胎動、宮縮、筆記與照片。部分資料會快取在裝置上。連結帳號可能需要電子郵件或登入服務。</p>
+      <p>Little Mirrors 使用 Firebase 管理訪客和登入帳號。您可以使用電子郵件或其他登入服務。依照所用功能，帳號記錄可能包括名稱、孕期日期、症狀、心情、提醒、寶寶日記、胎動、宮縮、筆記及分享權限。部分記錄會暫存在裝置上。日記可能同步照片記錄的日期、週數和本機檔案參照。此版本不會上傳照片本身。</p>
     </div>
     <div class="section">
       <h2>2. 健康與裝置權限</h2>
-      <p>若您授予 Apple 健康權限，應用程式可匯入體重與血壓資料。您可以在裝置設定撤回權限。相機與照片權限讓您選擇圖片。開啟通知後，平台供應商可能會處理推播權杖。診斷資訊可能用於排除故障。</p>
+      <p>經您授權，應用程式可從 Apple 健康或 Health Connect 匯入體重和血壓。應用程式僅讀取健康服務的資料，並將匯入的數值、日期和樣本識別碼存入您的私人 Firebase 記錄，以免重複匯入。您可在裝置設定撤回權限。相機與照片權限讓您在本機日記中加入圖片。露米的聲音設定只選擇文字語氣，不錄音也不使用麥克風。通知可能使用裝置權杖。Firebase 會收到基本使用統計和診斷資料。我們不將健康記錄及日記文字用於分析或廣告。</p>
     </div>
     <div class="section">
       <h2>3. AI 功能</h2>
-      <p>使用 Lumi、標籤檢查或圖片預覽時，選取的文字、提示所需背景或圖片，包括您選擇的超音波影像或家長照片，可能會經由 Firebase 傳送到 Google Gemini 處理。部分版本可能透過香港的騰訊雲中繼服務轉送請求。您可以略過這些功能。AI 結果僅供一般資訊或示意用途。</p>
+      <p>露米鼓勵語僅供目前身在澳洲或美國且已登入的成年人選用。每次請求前都要確認年齡、所在國家並同意傳送。取消後仍可使用本機每日卡片。Little Mirrors 會核對帳號、應用程式真實性、國家和購買狀態，並記錄每日使用次數。傳給 Google Cloud Vertex AI（Gemini）的固定提示只帶入語言和語氣選項。Google 可能在全球處理並為防止濫用而保留內容。我們不向模型傳送姓名、帳號識別碼、孕產或健康資料、兒童資料、照片、用藥搜尋或日記內容。</p>
+      <p>回覆僅顯示在目前畫面，Little Mirrors 不儲存對話。您可清除回覆，並拒絕之後的請求。已傳送的請求無法撤回。使用額度在世界協調時間午夜重設，刪除帳號也會刪除該帳號的使用計數。露米不提供醫療建議。食物清單與用藥提問範本在本機運作，您可另行選擇將問題儲存到帳號。</p>
     </div>
     <div class="section">
       <h2>4. 分享、備份與購買</h2>
-      <p>開啟備份後，選取的媒體可能會複製到雲端儲存空間。伴侶可以存取您選擇分享的內容。取消連結無法收回對方已儲存的副本。應用程式可能處理商店交易參考資料、購買狀態、點數及邀請獎勵，以提供和恢復權益。商店付款由 Apple 或 Google 處理。</p>
+      <p>可選用的 AI 無尾熊頭像與免費貼圖及永久會員分開。功能開放時，僅供目前在澳洲或美國並已登入的成年人使用。每次繪製前，您須確認年齡和所在地並自行決定是否同意。送到 Google Cloud Vertex AI（Gemini）的內容僅限預設動物及畫風指令。Google 可能在全球處理並為防止濫用而保留內容。我們不向模型傳送照片、超音波影像、個人文字、兒童或健康資料、帳號識別碼或付款資訊。</p>
+      <p>Little Mirrors 會使用登入帳號、應用程式驗證、國家選項、所選畫風、隨機購買與交付參照及商店訂單狀態，核對上限、防止重複入帳並補入購買次數。次數隨帳號保留至使用、退款或刪除。完成的頭像暫存在伺服器，可在 15 分鐘內重取。到期後立即停止存取，伺服器自動清理可能稍後完成。未交付的保留次數到期會自動釋放。預覽可暫存在本機，您也可以自行透過系統分享選單留存副本。我們會將交易和交付狀態與圖片分開，隨帳號保存。</p>
+      <p>照片備份已停用。免費貼圖在本機製作，不需照片。您可透過系統分享選單分享貼圖或匯出記錄，請先確認內容和目的地。經您核准的伴侶只能看到您授權的資料，取消連結無法收回對方已儲存的副本。我們使用商店商品與交易參照、購買狀態和點數餘額，提供及恢復權益、防止重複入帳並處理退款。商店付款由 Apple 或 Google 處理。</p>
     </div>
     <div class="section">
       <h2>5. 選用廣告</h2>
-      <p>在支援廣告的版本中，已確認使用免費方案的年滿 18 歲使用者，可以選擇在「關於我們」頁面顯示一則非個人化 Google AdMob 橫幅。略過後仍可使用應用程式。付費與試用方案免廣告。您可以在適用時從「關於我們」或「隱私政策」重新查看選擇。廣告請求不會包含孕期和健康記錄、日記內容、照片或 AI 提示。</p>
+      <p>在支援廣告的版本中，已確認使用免費方案的年滿 18 歲使用者，可以選擇在「關於我們」頁面顯示一則非個人化 Google AdMob 橫幅。略過後仍可使用應用程式。付費方案免廣告。您可以在適用時從「關於我們」或「隱私政策」重新查看選擇。廣告請求不會包含孕期和健康記錄、日記內容、照片或 AI 提示。</p>
       <p>在適用地區，Google 會在請求廣告前提供同意表單。若缺少必要的選擇，橫幅會保持隱藏。<a class="contact-link" href="https://policies.google.com/privacy" rel="noopener">Google</a> 可能處理 IP 位址、裝置及應用程式識別碼、診斷資訊與廣告互動資料，以投放廣告、衡量成效、限制重複顯示及防止詐欺，並可能由 IP 位址推估大致位置。</p>
     </div>
     <div class="section">
@@ -308,7 +314,7 @@
       <h2>7. 存取、更正與聯絡</h2>
       <p>如需查閱、更正或刪除資料，請聯絡 <a class="contact-link" href="mailto:wksunshine@gmail.com">wksunshine@gmail.com</a>。請勿附上密碼、付款資料或敏感附件。我們可能需要確認帳號歸屬。</p>
     </div>
-    <p class="updated">本版自 2026 年 12 月 25 日起生效</p>
+    <p class="updated">本版自 2027 年 1 月 1 日起生效</p>
   </div>
 </div>
 <site-footer>&copy; 2026 Little Mirrors. All rights reserved.</site-footer>
