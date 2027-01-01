@@ -230,6 +230,11 @@
     .desktop-guide h2 { color: var(--ink); font-size: 23px; }
     .desktop-guide .eyebrow { color: var(--ink-soft); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 5px; }
     .desk-row { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; margin-top:16px; }
+    .desktop-guide .desk-row a[data-file="dmg"] { display:inline-block; padding:10px 17px; color:#fff; background:#464aab; border-radius:10px; text-decoration:none; font-weight:600; }
+    .desktop-guide .desk-row a[data-file="dmg"]:hover { background:#363a96; }
+    .desktop-guide .desk-row + p { margin-top:14px; }
+    .desktop-guide .desk-row button { color:var(--ink); background:transparent; border:1px solid var(--line); }
+    .desktop-guide .desk-row button:hover { background:var(--hover); }
     .desk-row button { font: inherit; font-size: 15px; font-weight:600; color:white; background:#464aab; cursor:pointer; border:0; border-radius:10px; min-height:44px; padding:10px 16px; }
     .desk-row button:hover { background:#363a96; }
     .desk-row span { font-size:14px; color:var(--ink-soft); }
@@ -271,8 +276,11 @@
 
     <section class="section desktop-guide" aria-labelledby="desk-en">
       <p class="eyebrow">Windows &amp; macOS</p>
-      <h2 id="desk-en">Hiro for Windows and Mac</h2>
-      <p>Desktop installers are not available to download here yet. You can start <strong>Quick Practice</strong> on your phone without a computer or account.</p>
+      <h2 id="desk-en">Hiro for Mac</h2>
+      <p>Hiro 1.0.0 for Mac with Apple silicon. Requires macOS 13 or later.</p>
+      <div class="desk-row"><a data-file="dmg" href="https://github.com/jimabby/card-assets/releases/download/hiro-desktop-v1.0.0/Hiro-1.0.0-mac-arm64.dmg">Download for Mac</a><a data-file="sha" href="https://github.com/jimabby/card-assets/releases/download/hiro-desktop-v1.0.0/SHA256SUMS.txt">SHA-256 checksum</a></div>
+      <p>Open the disk image and drag Hiro to Applications. Choose <strong>Start practising</strong> to try interview questions without a key. For browser automation, install Chrome or Edge in Applications. Hiro uses a separate browser session.</p>
+      <p>Windows and Intel Mac downloads are not available yet. On your phone, <strong>Quick Practice</strong> works without a computer.</p>
       <div class="desk-row">
         <button type="button" data-done="Link copied" data-fallback="Select and copy the link below">Copy desktop guide link</button>
         <span role="status"></span>
@@ -373,7 +381,10 @@
     <section class="section desktop-guide" aria-labelledby="desk-zh">
       <p class="eyebrow">Windows &amp; macOS</p>
       <h2 id="desk-zh">Hiro 電腦版</h2>
-      <p>此頁暫未提供 Windows 或 Mac 安裝檔。您可以在手機上開啟<strong>快速練習</strong>，不必使用電腦或登入帳號。</p>
+      <p>Hiro 1.0.0 適用於搭載 Apple 晶片的 Mac，需安裝 macOS 13 或更新版本。</p>
+      <div class="desk-row"><a data-file="dmg" href="https://github.com/jimabby/card-assets/releases/download/hiro-desktop-v1.0.0/Hiro-1.0.0-mac-arm64.dmg">下載 Mac 版</a><a data-file="sha" href="https://github.com/jimabby/card-assets/releases/download/hiro-desktop-v1.0.0/SHA256SUMS.txt">SHA-256 校驗值</a></div>
+      <p>打開磁碟映像檔，將 Hiro 拖到「應用程式」。按 <strong>Start practising</strong> 即可練習面試題，不需要金鑰。若要自動操作網站，請將 Chrome 或 Edge 安裝至「應用程式」。Hiro 會使用獨立的瀏覽器工作階段。</p>
+      <p>暫未提供 Windows 或 Intel Mac 版下載。手機上的<strong>快速練習</strong>不需要電腦。</p>
       <div class="desk-row">
         <button type="button" data-done="已複製連結" data-fallback="請選取並複製下方連結">複製電腦版指南連結</button>
         <span role="status"></span>
